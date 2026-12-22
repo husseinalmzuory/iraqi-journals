@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فهرس المجلات العراقية</title>
+<meta name="description" content="ابحث في بحوث المجلات العلمية العراقية، وانتقل إلى البحث في موقع المجلة الرسمي.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <nav><a class="brand" href="#">فهرس المجلات العراقية</a><a href="#about">عن الفهرس</a></nav>
+  <h1>ابحث في بحوث المجلات العراقية</h1>
+  <form id="form" role="search">
+    <label class="sr" for="q">كلمات البحث</label>
+    <input id="q" type="search" placeholder="عنوان البحث أو اسم الباحث" autocomplete="off" enterkeyhint="search">
+    <button>بحث</button>
+  </form>
+  <p id="stats" aria-live="polite">جارٍ تحميل الفهرس…</p>
+</header>
+<svg class="frieze" aria-hidden="true" width="100%" height="44"><defs>
+  <g id="pet"><ellipse cx="22" cy="11" rx="4" ry="7.5"/></g>
+  <pattern id="ros" width="44" height="44" patternUnits="userSpaceOnUse"><g class="petals">
+    <use href="#pet"/><use href="#pet" transform="rotate(45 22 22)"/><use href="#pet" transform="rotate(90 22 22)"/><use href="#pet" transform="rotate(135 22 22)"/><use href="#pet" transform="rotate(180 22 22)"/><use href="#pet" transform="rotate(225 22 22)"/><use href="#pet" transform="rotate(270 22 22)"/><use href="#pet" transform="rotate(315 22 22)"/></g><circle class="eye" cx="22" cy="22" r="4.5"/></pattern></defs>
+  <rect width="100%" height="44" fill="url(#ros)"/></svg>
+<main class="band">
+  <section id="list">
+    <details id="filters" open><summary>تصفية النتائج</summary><div class="filters">
+      <label>الجامعة<select id="u"></select></label>
+      <label>المجلة<select id="j"></select></label>
+      <label>من سنة<select id="from"></select></label>
+      <label>إلى سنة<select id="to"></select></label>
+      <label>الترتيب<select id="s"><option value="">الأكثر صلة</option><option value="new">الأحدث</option><option value="old">الأقدم</option></select></label>
+    </div></details>
+    <div id="chips"></div>
+    <h2 id="count" aria-live="polite"></h2>
+    <ol id="results"></ol>
+    <button id="more" class="ghost" hidden>عرض المزيد</button>
+  </section>
+  <article id="paper" hidden></article>
+  <section id="aboutbox" hidden>
+    <h2>عن الفهرس</h2>
+    <p>يجمع هذا الفهرس العناوين وأسماء الباحثين وبيانات النشر من مواقع المجلات العراقية نفسها، ويحيلك إلى صفحة البحث في موقع المجلة. لا نستضيف ملفات البحوث ولا نعرض ملخصاتها، وحقوقها تبقى لأصحابها.</p>
+    <p>هذه نسخة تجريبية تشمل المجلات أدناه فقط. تُنقل البيانات كما نشرتها المجلات، فقد يظهر فيها خطأ في اسم أو سنة.</p>
+    <p id="contact" hidden>لطلب تصحيح أو حذف: <a></a></p>
+    <h3>المجلات المشمولة</h3><ul id="journals"></ul>
+    <p id="updated"></p>
+  </section>
+</main>
+<noscript>يحتاج الفهرس إلى تفعيل JavaScript.</noscript>
+<script src="data/journals.js"></script>
+<script src="app.js"></script>
+</body></html>
