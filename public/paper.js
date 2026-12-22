@@ -1,0 +1,1 @@
+document.getElementById('copy').onclick = async e => { const c = document.getElementById('cite'); try { await navigator.clipboard.writeText(c.textContent); e.target.textContent = 'تم النسخ'; } catch { getSelection().selectAllChildren(c); e.target.textContent = 'النص محدد، انسخه يدوياً'; } };

@@ -1,35 +1,20 @@
-// ينظّف البيانات الخام ويكتب public/data/*.js   —   node build.mjs
+// ينظّف البيانات الخام ويكتب papers/*.json   —   node build.mjs [--crossref-only]
 import fs from 'node:fs'; import path from 'node:path';
 import { journals } from './journals.mjs';
-const here = import.meta.dirname, out = path.join(here, 'public', 'data');
+import { NOW, AR, clean, all, name, split, uniq, NOTPAPER, fixYears } from './clean.mjs';
+const here = import.meta.dirname, out = path.join(here, 'papers');
 fs.mkdirSync(out, { recursive: true });
-const NOW = new Date().getFullYear(), AR = /[\u0600-\u06ff]/;
-const ent = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
-const dec1 = s => s.replace(/&(#x[\da-f]+|#\d+|\w+);/gi, (m, e) => { try { return e[0] === '#' ? String.fromCodePoint(/^#x/i.test(e) ? parseInt(e.slice(2), 16) : +e.slice(1)) : ent[e] ?? m; } catch { return m; } });
-const clean = s => dec1(dec1(s.replace(/<!\[CDATA\[|\]\]>/g, ''))).replace(/<\/?[a-z][^>]*>/gi, '').replace(/[\u200b-\u200f\u202a-\u202e\ufeff]/g, '').replace(/\s+/g, ' ').trim();
-const all = (r, tag) => [...r.matchAll(new RegExp(`<dc:${tag}[^>]*>([\\s\\S]*?)</dc:${tag}>`, 'g'))].map(m => clean(m[1])).filter(Boolean);
-
-// يحذف الألقاب العلمية من بداية الاسم: أ.د. ، م.م. ، الدكتور ، Prof. Dr. ...
-export function name(s) {
-  s = s.replace(/^([^,،]+)[,،]\s*([^,،]+)$/, '$2 $1').replace(/\s+/g, ' ').trim();
-  for (let p; p !== s;) { p = s; s = s
-    .replace(/^(?:(?:[أاإ]|م|د|ا\.?م|أ\.?م)\s*[.\/٠]\s*)+(?=\S)/, '')
-    .replace(/^[دمأا]\s+(?=\S+\s+\S)/, '')
-    .replace(/^ا?ل?[اأإآ]?لم?[اأإآ]?(?:ستاذة?|در[ّ]?[ِ]?س)\s+(?:(?:المساعد|المشارك)\s+)?(?:الد[كک]تورة?\s+)?(?=\S)/, '').replace(/^ا?لد[كک]تور[ةه]?\s*(?=\S+\s\S)/, '')
-    .replace(/^(?:الباحثة?|طالبة? الد[كک]توراه|الأستاذة?|الاستاذة?|الد[كک]تور[ةه]?|المدرس|د[كک]تور[ةه]?)(?:\s+(?:المساعد|المشارك))?[\s.]+(?=\S+\s)/, '')
-    .replace(/^(?:(?:assist(?:ant)?|asst|ass|assoc|lect(?:urer)?|prof(?:essor)?|dr|ph\.?d)\b\.?\s*)+(?=\S)/i, '')
-    .replace(/^[\s.,،\-–:*]+|[\s,،\-–:*]+$/g, ''); }
-  return s;
-}
-// بعض المجلات تضع عدة باحثين في خانة واحدة: يفصلهم عند الترقيم أو اللقب العلمي
-export function split(s) {
-  return s.replace(/\(?\bp\.?h\.?\s?d\b\.?\)?/gi, ' ').replace(/\([^)]*\)?/g, ' ').replace(/ـ+/g, '').replace(/(?<=[^\s.]{2})\s\.\s(?=[^\s.]{2})/g, ' ')
-    .split(/\s*\d+\s*[-.–)]*\s*|\s*(?=(?<![\p{L}.]\s*)[أا]\s*\.\s*(?:م\s*\.?\s*)?[دم]?(?![\p{L}]))|\s+(?=أ\s*\.\s*(?:م\s*\.\s*)?[دم](?!\p{L}))|\s+(?=(?:[أام]\s*\.\s*)*[دم]\s*\.)|\s+(?=(?:(?:asst|assist|assoc|lect|ass)\b\.?|prof\b\.?|dr\.)\s*\S)|\s*[;؛]\s*/iu);
-}
-const uniq = a => { const seen = new Set(); return a.filter(x => { x = x || ''; const k = x.toLowerCase().replace(/[\s.\-]/g, ''); return /\p{L}.*\p{L}/u.test(k) && k.length > 1 && !seen.has(k) && seen.add(k); }); };
-const NOTPAPER = /^(?:هيئة التحرير|هيأة التحرير|المحتويات|الفهرس|فهرس المحتويات|الغلاف|كلمة العدد|محتويات العدد|حول المجلة|العدد كامل[اًا]*|editorial board|table of contents|cover(?: page)?|front matter|back matter|contents|full issue)\s*$/i;
-
-let grand = 0; const meta = [];
+// موقع IASJ انتقل إلى عنوان جديد، والعناوين القديمة لا تعمل
+const LINKS = fs.existsSync(path.join(here, 'links.json')) ? JSON.parse(fs.readFileSync(path.join(here, 'links.json'))) : {};
+const fixUrl = (u, j) => { u = u.replace(/^https?:\/\/iasj\.rdd\.edu\.iq/, 'https://iasj.mohesr.gov.iq'); let h; try { h = new URL(u).host; } catch { return j?.site ?? ''; } return j && LINKS[j.id + '|' + h.replace('iasj.mohesr.gov.iq', 'iasj.rdd.edu.iq')]?.v === 'dead' || /^(www\.)?iasj\.net$/.test(h) && j ? j.site : u; };
+const crossrefRow = (w, j) => {
+  const ts = [...(w.title ?? []), ...(w['original-title'] ?? [])].map(clean).filter(Boolean), url = fixUrl(w.resource?.primary?.URL ?? '', j);
+  if (!/^https?:\/\//.test(url) || !ts.length || NOTPAPER.test(ts[0]) || !/\p{L}{3}/u.test(ts[0]) || /\?{4}/.test(ts[0])) return null;
+  const cs = uniq((w.author ?? []).map(x => clean(x.name ?? [x.given, x.family].filter(Boolean).join(' '))).flatMap(split).map(name)), y = w.issued?.['date-parts']?.[0]?.[0];
+  return [ts.find(t => AR.test(t)) ?? '', ts.find(t => !AR.test(t)) ?? '', cs.filter(c => AR.test(c)), cs.filter(c => !AR.test(c)), y >= 1950 && y <= NOW ? y : 0, clean(w.volume ?? ''), clean(w.issue ?? ''), url, w.DOI];
+};
+const save = (id, rows) => fs.writeFileSync(path.join(out, id + '.json'), '[\n' + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
+let fixed = 0, grand = 0; const meta = [];
 for (const [ji, j] of journals.entries()) {
   const dir = path.join(here, 'data', 'raw', j.id), st = { raw: 0, deleted: 0, dup: 0, notPaper: 0, noTitle: 0, noLink: 0, noYear: 0, noAuthor: 0 }, seen = new Set(), rows = [];
   if (!fs.existsSync(dir)) { console.log(j.id, 'no data'); continue; }
@@ -56,16 +41,26 @@ for (const [ji, j] of journals.entries()) {
   const cf = path.join(dir, 'crossref.json'), art = u => u.match(/\/article\/view\/(\d+)/)?.[1] ?? u;
   if (fs.existsSync(cf)) { const have = new Set(rows.map(r => art(r[7]))), dois = new Set(rows.map(r => r[8].toLowerCase()).filter(Boolean)); st.crossref = 0;
     for (const w of JSON.parse(fs.readFileSync(cf))) {
-      const url = w.resource?.primary?.URL ?? '', ts = [...(w.title ?? []), ...(w['original-title'] ?? [])].map(clean).filter(Boolean);
-      if (!/^https?:\/\//.test(url) || !ts.length || have.has(art(url)) || dois.has(w.DOI.toLowerCase()) || NOTPAPER.test(ts[0])) continue; have.add(art(url));
-      const cs = uniq((w.author ?? []).map(x => clean(x.name ?? [x.given, x.family].filter(Boolean).join(' '))).flatMap(split).map(name)), y = w.issued?.['date-parts']?.[0]?.[0];
-      rows.push([ts.find(t => AR.test(t)) ?? '', ts.find(t => !AR.test(t)) ?? '', cs.filter(c => AR.test(c)), cs.filter(c => !AR.test(c)), y >= 1950 && y <= NOW ? y : 0, w.volume ?? '', w.issue ?? '', url, w.DOI]); st.crossref++;
+      const r = crossrefRow(w); if (!r || have.has(art(r[7])) || dois.has(w.DOI.toLowerCase())) continue; have.add(art(r[7])); rows.push(r); st.crossref++;
     } }
-  rows.sort((a, b) => b[4] - a[4]);
-  fs.writeFileSync(path.join(out, j.id + '.js'), `addJournal(${JSON.stringify(j.id)},${JSON.stringify(rows).replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, ' ')});`);
+  fixed += fixYears(rows); rows.sort((a, b) => b[4] - a[4]);
+  save(j.id, rows);
   let state = {}; try { state = JSON.parse(fs.readFileSync(path.join(dir, 'state.json'))); } catch {}
   meta.push({ id: j.id, ar: j.ar, en: j.en, uni: j.uni, site: j.site, n: rows.length });
   grand += rows.length; console.log(j.id.padEnd(7), 'papers', rows.length, state.done ? 'complete' : 'PARTIAL', JSON.stringify(st));
 }
-fs.writeFileSync(path.join(out, 'journals.js'), `window.JOURNALS=${JSON.stringify(meta)};window.UPDATED=${JSON.stringify(new Date().toISOString().slice(0, 10))};`);
-console.log('TOTAL', grand);
+// مجلات catalog.json من Crossref
+const cat = JSON.parse(fs.readFileSync(path.join(here, 'catalog.json'))), byIssn = new Map(cat.flatMap(j => j.issn.map(i => [i, j.id]))), R = new Map(cat.map(j => [j.id, []])), seenDoi = new Set(), st = { raw: 0, dup: 0, bad: 0, foreign: 0 }, cdir = path.join(here, 'data', 'crossref');
+for (const f of fs.readdirSync(cdir).filter(f => f.endsWith('.json'))) for (const w of JSON.parse(fs.readFileSync(path.join(cdir, f)))) {
+  st.raw++; const d = w.DOI.toLowerCase(); if (seenDoi.has(d)) { st.dup++; continue; } seenDoi.add(d);
+  const id = (w.ISSN ?? []).map(i => byIssn.get(i)).find(Boolean); if (!id) { st.foreign++; continue; }
+  const r = crossrefRow(w, cat.find(j => j.id === id)); if (!r) { st.bad++; continue; } R.get(id).push(r);
+}
+for (const j of cat) {
+  fixed += fixYears(R.get(j.id)); const seen = new Set(), rows = R.get(j.id).filter(r => { const k = r[0] + '|' + r[1] + '|' + r[4] + '|' + r[2].join() + r[3].join(); return !seen.has(k) && seen.add(k); }).sort((a, b) => b[4] - a[4] || (a[8] < b[8] ? -1 : 1));
+  st.dup += R.get(j.id).length - rows.length; if (!rows.length) continue;
+  save(j.id, rows); meta.push({ id: j.id, ar: j.ar, en: j.en, uni: j.uni, site: j.site, n: rows.length }); grand += rows.length;
+}
+console.log('crossref', JSON.stringify(st));
+fs.writeFileSync(path.join(here, 'papers', 'journals.json'), JSON.stringify({ updated: new Date().toISOString().slice(0, 10), journals: meta }, null, 1));
+console.log('years fixed', fixed); console.log('TOTAL', grand, 'journals', meta.length);

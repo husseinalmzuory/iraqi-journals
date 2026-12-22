@@ -1,99 +1,78 @@
-'use strict';
+import { norm, normCh, tokens } from './norm.js';
 const CONTACT = ''; // ضع هنا بريد طلبات التصحيح والحذف ليظهر في صفحة "عن الفهرس"
 const $ = id => document.getElementById(id), PAGE = 25, AR = /[\u0600-\u06ff]/;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const num = n => n.toLocaleString('en-US');
-// توحيد أشكال الحروف: أإآ←ا، ة←ه، ى←ي، وحذف التشكيل
-const CH = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ى': 'ي', 'ی': 'ي', 'ئ': 'ي', 'ؤ': 'و', 'ک': 'ك', 'گ': 'ك' };
-const normCh = c => /[\u064b-\u065f\u0670\u0640]/.test(c) ? '' : CH[c] ?? c;
-const norm = s => s.normalize('NFC').toLowerCase().replace(/[\u064b-\u065f\u0670\u0640]/g, '').replace(/[أإآٱةىیئؤکگ]/g, c => CH[c]).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const terms = q => norm(q).split(' ').filter(Boolean).map(t => /^(?:ال|وال|بال)/.test(t) && t.length > 5 ? t.replace(/^(?:وال|بال|ال)/, '') : t);
-const byId = Object.fromEntries(JOURNALS.map(j => [j.id, j])), P = [], byKey = new Map();
-let loaded = 0, failed = 0, shown = PAGE, hits = [];
-
-window.addJournal = (id, rows) => { for (const r of rows) {
-  const [ta, te, aa, ae, y, v, n, url, doi] = r, names = [...aa, ...ae];
-  const p = { j: byId[id], ta, te, aa, ae, y, v, n, url, doi, key: id + '/' + url.replace(/^https?:\/\/[^/]+\//, '').replace(/^.*\/article\/view\//, ''), nt: ' ' + norm(ta + ' ' + te), na: ' ' + names.map(norm).join(' | ') };
-  P.push(p); byKey.set(p.key, p); } };
-for (const j of JOURNALS) { const s = document.createElement('script'); s.src = 'data/' + j.id + '.js';
-  const done = () => { loaded++; if (loaded < JOURNALS.length) $('stats').textContent = `جارٍ تحميل الفهرس… ${loaded} من ${JOURNALS.length} مجلة`; else ready(); };
-  s.onload = done; s.onerror = () => { failed++; done(); }; document.head.append(s); }
-
 const state = () => new URLSearchParams(location.hash.slice(1));
 const link = o => '#' + new URLSearchParams(Object.entries(o).filter(([, v]) => v)).toString();
-function set(o) { const s = Object.fromEntries(state()); delete s.id; delete s.about; location.hash = link({ ...s, ...o }).slice(1); }
 const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
-function fillJournals(u) { $('j').innerHTML = opt('', 'كل المجلات') + JOURNALS.filter(j => !u || j.uni === u).map(j => opt(j.id, `${j.ar} (${num(j.n)})`)).join(''); }
+let M, J, Y, hits = [], shown = PAGE, run = 0;
 
-function ready() {
-  $('stats').textContent = `${num(P.length)} بحث من ${JOURNALS.length - failed} مجلة` + (failed ? `. تعذّر تحميل ${failed} مجلة، أعد تحميل الصفحة.` : '');
-  $('u').innerHTML = opt('', 'كل الجامعات') + [...new Set(JOURNALS.map(j => j.uni))].map(u => opt(u, u)).join('');
-  const ys = [...new Set(P.map(p => p.y).filter(Boolean))].sort((a, b) => b - a);
-  for (const i of ['from', 'to']) $(i).innerHTML = opt('', 'الكل') + ys.map(y => opt(y, y)).join('');
-  $('journals').innerHTML = JOURNALS.map(j => `<li><a href="${esc(link({ j: j.id }))}">${esc(j.ar)}</a><p class="where">${esc(j.uni)}، ${num(j.n)} بحث. <a href="${esc(j.site)}" target="_blank" rel="noopener">الموقع الرسمي</a></p></li>`).join('');
-  $('updated').textContent = 'آخر تحديث للبيانات: ' + UPDATED;
-  if (CONTACT) { const a = $('contact').querySelector('a'); a.href = 'mailto:' + CONTACT; a.textContent = CONTACT; $('contact').hidden = false; }
-  if (innerWidth < 600) $('filters').open = false;
-  addEventListener('hashchange', () => { shown = PAGE; route(); }); route();
-}
+const cache = new Map();
+function get(f) { if (!cache.has(f)) cache.set(f, fetch('data/' + f + '.json?v=' + (M?.updated ?? '') + (M?.total ?? '')).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); }).catch(e => { cache.delete(f); throw e; })); return cache.get(f); }
+const unpack = s => { if (!s) return []; let p = 0; return s.split(',').map(x => p += parseInt(x, 36)); };
+// آخر ملف تبدأ كلماته قبل k أو عندها
+const at = (list, k) => { let lo = 0, hi = list.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (list[m] <= k) lo = m; else hi = m - 1; } return lo; };
 
-function search(s) {
-  const T = terms(s.get('q') ?? ''), u = s.get('u'), j = s.get('j'), f = +s.get('from'), t = +s.get('to'), au = s.get('au') && norm(s.get('au')), out = [];
-  for (const p of P) {
-    if (u && p.j.uni !== u || j && p.j.id !== j || f && !(p.y >= f) || t && !(p.y && p.y <= t)) continue;
-    if (au && !(p.na + ' | ').includes(' ' + au + ' | ')) continue;
-    let sc = 0, ok = true;
-    for (const w of T) { const a = p.nt.indexOf(w), b = p.na.indexOf(w); if (a < 0 && b < 0) { ok = false; break; }
-      sc += Math.max(a < 0 ? 0 : /^ (ال)?$/.test(p.nt.slice(Math.max(0, a - 3), a).match(/ (ال)?$/)?.[0] ?? '') ? 3 : 1, b < 0 ? 0 : p.na[b - 1] === ' ' ? 3 : 1); }
-    if (ok) out.push([sc, p]);
-  }
-  const o = s.get('s'), Y = p => p.y || (o === 'old' ? 9999 : 0);
-  return out.sort((a, b) => o === 'old' ? Y(a[1]) - Y(b[1]) : o === 'new' || !T.length ? Y(b[1]) - Y(a[1]) : b[0] - a[0] || Y(b[1]) - Y(a[1])).map(x => x[1]);
+// نتائج كلمة واحدة: رقم البحث ← درجة الصلة. الكلمات من 3 أحرف فأكثر تطابق بداية الكلمة أيضاً
+async function word(w) {
+  const a = at(M.idx, w); let b = w.length > 2 ? at(M.idx, w + '\uffff') : a; if (b - a > 7) b = a;
+  const parts = await Promise.all(Array.from({ length: b - a + 1 }, (_, i) => get('i/' + (a + i)))), S = new Map();
+  for (const p of parts) for (const key in p) { const k = key.slice(1), full = k === w; if (!full && !(w.length > 2 && k.startsWith(w))) continue;
+    const [t, u] = p[key].split(';'); for (const l of [t, u]) for (const id of unpack(l)) { const sc = full ? 4 : 2; if ((S.get(id) ?? 0) < sc) S.set(id, sc); } }
+  return S;
 }
-// تظليل الكلمات المطابقة مع الحفاظ على النص الأصلي
+async function search(s) {
+  const T = [...new Set(tokens(s.get('q') ?? ''))], au = s.get('au') && norm(s.get('au')), sets = await Promise.all([...T.map(word), ...(au ? [get('a/' + at(M.aut, au)).then(p => new Map(unpack(p['_' + au]?.split(';')[0]).map(i => [i, 0])))] : [])]);
+  const u = s.get('u'), j = s.get('j'), f = +s.get('from'), t = +s.get('to'), o = s.get('s');
+  const okJ = M.journals.map(x => (!u || x[3] === u) && (!j || x[0] === j)), ok = i => okJ[J[i]] && (!f || Y[i] >= f) && (!t || Y[i] && Y[i] <= t);
+  let ids = [];
+  if (sets.length) { sets.sort((a, b) => a.size - b.size); const sc = new Map(); for (const [id, v] of sets[0]) { let sum = v, all = true; for (let k = 1; k < sets.length; k++) { const x = sets[k].get(id); if (x === undefined) { all = false; break; } sum += x; } if (all && ok(id)) sc.set(id, sum); }
+    ids = [...sc.keys()].sort(o ? (a, b) => a - b : (a, b) => sc.get(b) - sc.get(a) || a - b); }
+  else if (!(s.get('q') ?? '').trim()) for (let i = 0; i < M.total; i++) if (ok(i)) ids.push(i);
+  if (o === 'old') { ids.reverse(); const k = ids.findIndex(i => Y[i]); if (k > 0) ids = [...ids.slice(k), ...ids.slice(0, k)]; }
+  return ids;
+}
+// تظليل بداية الكلمات المطابقة مع الحفاظ على النص الأصلي
 function hi(text, T) {
   if (!T.length) return esc(text);
-  let n = ''; const map = []; [...text].forEach((c, i) => { for (const x of normCh(c.toLowerCase())) { n += x; map.push(i); } });
-  const src = [...text], on = new Set();
-  for (const w of T) for (let i = n.indexOf(w); i >= 0; i = n.indexOf(w, i + w.length)) for (let k = i; k < i + w.length; k++) on.add(map[k]);
-  let h = '', m = false; src.forEach((c, i) => { if (on.has(i) !== m) { h += m ? '</mark>' : '<mark>'; m = !m; } h += esc(c); }); return h + (m ? '</mark>' : '');
+  let n = ''; const map = [], src = [...text], on = new Set(); src.forEach((c, i) => { for (const x of normCh(c.toLowerCase())) { n += x; map.push(i); } });
+  for (const w of T) for (const m of n.matchAll(new RegExp(`(?<![\\p{L}\\p{N}])(?:وال|بال|كال|فال|لل|ال)?(${w})${w.length > 2 ? '' : '(?![\\p{L}\\p{N}])'}`, 'gu'))) for (let k = m.index + m[0].length - w.length; k < m.index + m[0].length; k++) on.add(map[k]);
+  let h = '', mk = false; src.forEach((c, i) => { if (on.has(i) !== mk) { h += mk ? '</mark>' : '<mark>'; mk = !mk; } h += esc(c); }); return h + (mk ? '</mark>' : '');
 }
-const names = p => p.ta && p.aa.length || !p.ae.length ? p.aa : p.ae;
-const where = p => [p.j.ar, p.j.uni, p.y || 'السنة غير مذكورة'].join('، ');
-
-function route() {
-  const s = state(), id = s.get('id'), about = location.hash === '#about';
-  $('list').hidden = !!id || about; $('paper').hidden = !id; $('aboutbox').hidden = !about;
-  document.title = 'فهرس المجلات العراقية';
-  if (about) return $('aboutbox').scrollIntoView();
-  if (id) return paper(byKey.get(id));
+async function draw(me) {
+  const T = tokens(state().get('q') ?? ''), ids = hits.slice(0, shown), rows = await Promise.all(ids.map(async i => (await get('d/' + Math.floor(i / M.chunk)))[i % M.chunk])); if (me !== run) return;
+  $('count').textContent = hits.length ? `عدد النتائج: ${num(hits.length)}` : 'لا توجد نتائج. جرّب كلمات أقل أو أزل بعض عوامل التصفية.';
+  $('results').innerHTML = rows.map(([t, a, slug], k) => { const j = M.journals[J[ids[k]]];
+    return `<li dir="${AR.test(t) ? 'rtl' : 'ltr'}"><h3><a href="p/${esc(j[0])}/${esc(slug)}.html">${hi(t, T)}</a></h3><p class="by"><bdi>${a ? hi(a, T) : 'الباحث غير مذكور'}</bdi></p><p class="where"><bdi>${esc([j[1], j[3], Y[ids[k]] || 'السنة غير مذكورة'].join('، '))}</bdi></p></li>`; }).join('');
+  $('more').hidden = hits.length <= shown; $('list').removeAttribute('aria-busy');
+}
+function fillJournals(u) { const by = Map.groupBy ? Map.groupBy(M.journals.filter(j => !u || j[3] === u), j => j[3]) : new Map([['المجلات', M.journals.filter(j => !u || j[3] === u)]]);
+  $('j').innerHTML = opt('', 'كل المجلات') + [...by].map(([n, l]) => `<optgroup label="${esc(n)}">${l.map(j => opt(j[0], `${j[1]} (${num(j[4])})`)).join('')}</optgroup>`).join(''); }
+const fail = () => { $('count').textContent = 'تعذّر تحميل النتائج. تحقق من الاتصال ثم أعد المحاولة.'; $('results').innerHTML = ''; $('more').hidden = true; $('list').removeAttribute('aria-busy'); };
+async function route() {
+  const s = state(), about = location.hash === '#about', id = s.get('id'), me = ++run;
+  // روابط النسخة الأولى
+  if (id) { const [j, ...k] = id.split('/'); if (M.journals.some(x => x[0] === j)) location.replace(`p/${j}/${k.join('/').replace(/[^\w]+/g, '-').toLowerCase()}.html`); return; }
+  $('list').hidden = about; $('aboutbox').hidden = !about; if (about) return $('aboutbox').scrollIntoView();
   fillJournals(s.get('u')); $('q').value = s.get('q') ?? ''; for (const k of ['u', 'j', 'from', 'to', 's']) $(k).value = s.get(k) ?? '';
   const au = s.get('au'); $('chips').innerHTML = au ? `<button id="clearau">الباحث: ${esc(au)} (إزالة)</button>` : ''; if (au) $('clearau').onclick = () => set({ au: '' });
-  hits = search(s); draw(terms(s.get('q') ?? ''));
+  $('list').setAttribute('aria-busy', 'true'); $('count').textContent = 'جارٍ البحث…';
+  try { const r = await search(s); if (me !== run) return; hits = r; await draw(me); } catch (e) { console.error(e); if (me === run) fail(); }
 }
-function draw(T) {
-  $('count').textContent = hits.length ? `عدد النتائج: ${num(hits.length)}` : 'لا توجد نتائج. جرّب كلمات أقل أو أزل بعض عوامل التصفية.';
-  $('results').innerHTML = hits.slice(0, shown).map(p => { const t = p.ta || p.te, a = names(p);
-    return `<li dir="${p.ta ? 'rtl' : 'ltr'}"><h3><a href="${esc(link({ id: p.key }))}">${hi(t, T)}</a></h3><p class="by"><bdi>${a.length ? hi(a.join(AR.test(a[0]) ? '، ' : ', '), T) : 'الباحث غير مذكور'}</bdi></p><p class="where"><bdi>${esc(where(p))}</bdi></p></li>`; }).join('');
-  $('more').hidden = hits.length <= shown;
-}
-function cite(p) {
-  const ar = !!p.ta, a = names(p), t = p.ta || p.te, d = p.doi ? 'https://doi.org/' + p.doi : p.url, y = p.y || (ar ? 'د.ت.' : 'n.d.');
-  return `${a.length ? a.join(ar ? '، ' : ', ') + ' ' : ''}(${y}). ${t.replace(/\.$/, '')}. ${ar ? p.j.ar : p.j.en}${p.v ? (ar ? '، ' : ', ') + p.v : ''}${p.n ? `(${p.n})` : ''}. ${d}`;
-}
-function paper(p) {
-  const box = $('paper'); if (!p) { box.innerHTML = '<h2>لم نجد هذا البحث</h2><p><a href="#">العودة إلى البحث</a></p>'; return; }
-  const t = p.ta || p.te, alt = p.ta && p.te, au = l => l.map(n => `<a href="${esc(link({ au: n }))}">${esc(n)}</a>`).join('');
-  document.title = t; const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
-  box.innerHTML = `<button class="ghost" id="back">رجوع</button><h2 dir="auto">${esc(t)}</h2>${alt ? `<p class="alt" dir="ltr">${esc(p.te)}</p>` : ''}
-  <div class="acts"><a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">اذهب إلى البحث في موقع المجلة</a></div>
-  <dl>${row('الباحثون', au(p.aa))}${row(p.aa.length ? 'بالإنجليزية' : 'الباحثون', p.ae.length ? `<span dir="ltr">${au(p.ae)}</span>` : '')}${row('المجلة', `<a href="${esc(link({ j: p.j.id }))}">${esc(p.j.ar)}</a>`)}${row('الجامعة', esc(p.j.uni))}${row('السنة', p.y)}${row('المجلد', esc(p.v))}${row('العدد', esc(p.n))}${row('DOI', p.doi && `<bdi>${esc(p.doi)}</bdi>`)}</dl>
-  <h3>الاستشهاد بالبحث</h3><p class="cite" id="cite" dir="auto">${esc(cite(p))}</p><button class="ghost" id="copy">نسخ الاستشهاد</button><p class="note">صيغة قريبة من APA. راجعها قبل اعتمادها في بحثك.</p>`;
-  $('back').onclick = () => history.length > 1 ? history.back() : location.hash = '';
-  $('copy').onclick = async e => { try { await navigator.clipboard.writeText(cite(p)); e.target.textContent = 'تم النسخ'; } catch { getSelection().selectAllChildren($('cite')); e.target.textContent = 'النص محدد، انسخه يدوياً'; } };
-  box.scrollIntoView();
-}
-$('form').onsubmit = e => { e.preventDefault(); set({ q: $('q').value.trim(), au: '' }); $('q').blur(); };
+function set(o) { const s = Object.fromEntries(state()); delete s.about; const h = link({ ...s, ...o }); if (h.slice(1) === location.hash.slice(1)) { shown = PAGE; route(); } else location.hash = h.slice(1); }
+
+$('form').onsubmit = e => { e.preventDefault(); if (M) set({ q: $('q').value.trim(), au: '' }); $('q').blur(); };
 for (const k of ['j', 'from', 'to', 's']) $(k).onchange = e => set({ [k]: e.target.value });
 $('u').onchange = e => set({ u: e.target.value, j: '' });
-$('more').onclick = () => { shown += PAGE; draw(terms(state().get('q') ?? '')); };
+$('more').onclick = () => { shown += PAGE; draw(run).catch(fail); };
+if (innerWidth < 600) $('filters').open = false;
+if (CONTACT) { const a = $('contact').querySelector('a'); a.href = 'mailto:' + CONTACT; a.textContent = CONTACT; $('contact').hidden = false; }
+try {
+  M = await fetch('data/meta.json', { cache: 'no-cache' }).then(r => r.json()); J = new Uint16Array(M.total); Y = new Uint16Array(M.total);
+  let i = 0; for (const [y, j, n] of M.runs) { J.fill(j, i, i + n); Y.fill(y, i, i + n); i += n; }
+  $('stats').textContent = `${num(M.total)} بحث من ${num(M.journals.length)} مجلة`; $('updated').textContent = 'آخر تحديث للبيانات: ' + M.updated;
+  $('u').innerHTML = opt('', 'كل المؤسسات') + [...new Set(M.journals.map(j => j[3]))].sort((a, b) => a.localeCompare(b, 'ar')).map(u => opt(u, u)).join('');
+  const ys = [...new Set(M.runs.map(r => r[0]))].filter(Boolean).sort((a, b) => b - a); for (const k of ['from', 'to']) $(k).innerHTML = opt('', 'الكل') + ys.map(y => opt(y, y)).join('');
+  addEventListener('hashchange', () => { shown = PAGE; route(); }); route();
+} catch (e) { console.error(e); $('stats').textContent = 'تعذّر تحميل الفهرس. أعد تحميل الصفحة.'; }

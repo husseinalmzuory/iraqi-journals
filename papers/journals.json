@@ -1,0 +1,2493 @@
+{
+ "updated": "2026-12-22",
+ "journals": [
+  {
+   "id": "bsj",
+   "ar": "مجلة بغداد للعلوم",
+   "en": "Baghdad Science Journal",
+   "uni": "جامعة بغداد",
+   "site": "https://bsj.uobaghdad.edu.iq/",
+   "n": 3752
+  },
+  {
+   "id": "ijs",
+   "ar": "المجلة العراقية للعلوم",
+   "en": "Iraqi Journal of Science",
+   "uni": "جامعة بغداد",
+   "site": "https://ijs.uobaghdad.edu.iq/index.php/eijs",
+   "n": 5869
+  },
+  {
+   "id": "jeh",
+   "ar": "مجلة التربية للعلوم الإنسانية",
+   "en": "Journal of Education for Humanities",
+   "uni": "جامعة الموصل",
+   "site": "https://jeh.uomosul.edu.iq/index.php/jeh",
+   "n": 1787
+  },
+  {
+   "id": "kja",
+   "ar": "مجلة آداب الكوفة",
+   "en": "Kufa Journal of Arts",
+   "uni": "جامعة الكوفة",
+   "site": "https://journal.uokufa.edu.iq/index.php/kufa_arts",
+   "n": 2017
+  },
+  {
+   "id": "bcchj",
+   "ar": "مجلة مركز بابل للدراسات الإنسانية",
+   "en": "Journal of Babylon Center for Humanities Studies",
+   "uni": "جامعة بابل",
+   "site": "https://bcchj.uobabylon.edu.iq/index.php/bcchj",
+   "n": 5190
+  },
+  {
+   "id": "jubpas",
+   "ar": "مجلة جامعة بابل للعلوم الصرفة والتطبيقية",
+   "en": "Journal of University of Babylon for Pure and Applied Sciences",
+   "uni": "جامعة بابل",
+   "site": "https://www.journalofbabylon.com/index.php/JUBPAS",
+   "n": 1338
+  },
+  {
+   "id": "wjfh",
+   "ar": "مجلة واسط للعلوم الإنسانية",
+   "en": "Wasit Journal for Human Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://wjfh.uowasit.edu.iq/index.php/wjfh",
+   "n": 1198
+  },
+  {
+   "id": "ijas-d",
+   "ar": "المجلة العراقية للعلوم التطبيقية",
+   "en": "Iraqi Journal for Applied Sciences",
+   "uni": "جامعة ديالى",
+   "site": "https://ijas.uodiyala.edu.iq/index.php/IJAS",
+   "n": 100
+  },
+  {
+   "id": "mjh",
+   "ar": "مجلة المستنصرية للعلوم الإنسانية",
+   "en": "Mustansiriyah Journal of Humanities",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://mjh.uomustansiriyah.edu.iq/index.php/mjh",
+   "n": 999
+  },
+  {
+   "id": "ijms",
+   "ar": "المجلة العراقية للعلوم الطبية",
+   "en": "Iraqi Journal of Medical Sciences",
+   "uni": "جامعة النهرين",
+   "site": "https://iraqijms.net/index.php/jms",
+   "n": 800
+  },
+  {
+   "id": "ijas-k",
+   "ar": "المجلة العراقية للعلوم الإدارية",
+   "en": "Iraqi Journal for Administrative Sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://journals.uokerbala.edu.iq/index.php/ijas",
+   "n": 992
+  },
+  {
+   "id": "ijser",
+   "ar": "مجلة العراقية للبحوث الهندسية العلمية",
+   "en": "Al-Iraqia Journal of Scientific Engineering Research",
+   "uni": "الجامعة العراقية",
+   "site": "https://ijser.aliraqia.edu.iq/index.php/ijser",
+   "n": 155
+  },
+  {
+   "id": "j339",
+   "ar": "مجلة كلية التربية الاساسية",
+   "en": "journal of the college of basic education",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
+   "n": 6717
+  },
+  {
+   "id": "j451",
+   "ar": "مجلة الهندسة والتكنولوجيا",
+   "en": "Engineering and Technology Journal",
+   "uni": "الجامعة التكنولوجية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/451",
+   "n": 4957
+  },
+  {
+   "id": "j408",
+   "ar": "مجلة جامعة تكريت للعلوم الإنسانية",
+   "en": "Journal of Tikrit University for Humanities",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/408",
+   "n": 3678
+  },
+  {
+   "id": "j471",
+   "ar": "اداب الرافدين",
+   "en": "Adab AL Rafidayn",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/471",
+   "n": 3370
+  },
+  {
+   "id": "j463",
+   "ar": "مجلة كلية التربية",
+   "en": "Journal of College of Education",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/463",
+   "n": 3326
+  },
+  {
+   "id": "j464",
+   "ar": "مجلة لارك للفلسفة واللسانيات والعلوم الاجتماعية",
+   "en": "LARK JOURNAL FOR PHILOSOPHY, LINGUISTICS AND SOCIAL SCIENCES",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/464",
+   "n": 2876
+  },
+  {
+   "id": "j446",
+   "ar": "مجلة مركز دراسات الكوفة",
+   "en": "journal of kufa studies center",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/446",
+   "n": 2265
+  },
+  {
+   "id": "j305",
+   "ar": "مجلة ابحاث كلية التربية الاساسية",
+   "en": "College Of Basic Education Researches Journal",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/305",
+   "n": 2320
+  },
+  {
+   "id": "j59",
+   "ar": "مجلة العلوم الزراعية العراقية",
+   "en": "Iraqi Journal of Agricultural Sciences",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/59",
+   "n": 1860
+  },
+  {
+   "id": "j354",
+   "ar": "مجلة زانكو للعلوم الانسانية",
+   "en": "Zanco Journal of Human Sciences",
+   "uni": "جامعة صلاح الدين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/354",
+   "n": 1698
+  },
+  {
+   "id": "j404",
+   "ar": "مجلة تكريت للعلوم الصرفة",
+   "en": "Tikrit Journal of Pure Science",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/404",
+   "n": 1553
+  },
+  {
+   "id": "j400",
+   "ar": "مجلة تكريت للعلوم الإدارية والاقتصادية",
+   "en": "Tikrit Journal of Administrative and Economic Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/400",
+   "n": 1727
+  },
+  {
+   "id": "j475",
+   "ar": "المجلة العراقية للعلوم البيطرية",
+   "en": "Iraqi Journal of Veterinary Sciences",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/475",
+   "n": 1709
+  },
+  {
+   "id": "j314",
+   "ar": "مجلة زراعة الرافدين العراقية",
+   "en": "Mesopotamia Journal of Agriculture",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/314",
+   "n": 1631
+  },
+  {
+   "id": "j430",
+   "ar": "مجلة الغري للعلوم الاقتصادية والادارية",
+   "en": "AL Ghary Journal of Economic and Administrative Sciences",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/430",
+   "n": 1445
+  },
+  {
+   "id": "j414",
+   "ar": "مجلة جامعة الأنبار للعلوم الأنسانية",
+   "en": "Journal of University of Anbar for Humanities",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/414",
+   "n": 1569
+  },
+  {
+   "id": "j316",
+   "ar": "مجلة علوم الرافدين",
+   "en": "Rafidain journal of science",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/316",
+   "n": 1555
+  },
+  {
+   "id": "j52",
+   "ar": "مجلة الاستاذ للعلوم الانسانية والاجتماعية",
+   "en": "Alustath Journal for Human and Social Sciences",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/52",
+   "n": 1523
+  },
+  {
+   "id": "j55",
+   "ar": "مجلة التربية الرياضية",
+   "en": "Journal of Physical Education",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/55",
+   "n": 1436
+  },
+  {
+   "id": "j307",
+   "ar": "مجلة التربية والعلم",
+   "en": "JOURNAL OF EDUCATION AND SCIENCE",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/307",
+   "n": 1543
+  },
+  {
+   "id": "j154",
+   "ar": "مجلة بابل الطبية",
+   "en": "Medical Journal of Babylon",
+   "uni": "جامعة بابل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/154",
+   "n": 1506
+  },
+  {
+   "id": "j44",
+   "ar": "دراسات في التاريخ والاثار",
+   "en": "Magazine of historical studies and archaeology",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
+   "n": 1336
+  },
+  {
+   "id": "j35",
+   "ar": "الاكاديمي",
+   "en": "Al-Academy",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/35",
+   "n": 1349
+  },
+  {
+   "id": "j33",
+   "ar": "المجلة الطبية البيطرية العراقية",
+   "en": "The Iraqi Journal of Veterinary Medicine",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/33",
+   "n": 1231
+  },
+  {
+   "id": "j301",
+   "ar": "تنمية الرافدين",
+   "en": "TANMIAT AL-RAFIDAIN",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/301",
+   "n": 1243
+  },
+  {
+   "id": "j418",
+   "ar": "مجلة جامعة الانبار للعلوم الصرفة",
+   "en": "Journal of university of Anbar for Pure science",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/418",
+   "n": 1278
+  },
+  {
+   "id": "j318",
+   "ar": "مجلة هندسة الرافدين",
+   "en": "AL-Rafidain Engineering Journal (AREJ)",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/318",
+   "n": 1268
+  },
+  {
+   "id": "j398",
+   "ar": "مجلة بحوث اللغات",
+   "en": "journal of Language Studies",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/398",
+   "n": 1244
+  },
+  {
+   "id": "j461",
+   "ar": "مجلة العلوم الاساسية",
+   "en": "journal of Basic Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/461",
+   "n": 1147
+  },
+  {
+   "id": "j34",
+   "ar": "الرياضة المعاصرة",
+   "en": "Modern Sport",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/34",
+   "n": 1107
+  },
+  {
+   "id": "j483",
+   "ar": "مجلة الأنبار للعلوم الزراعية",
+   "en": "ANBAR JOURNAL OF AGRICULTURAL SCIENCES",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/483",
+   "n": 1178
+  },
+  {
+   "id": "j261",
+   "ar": "مجلة الباحث",
+   "en": "Al-Bahith Journal",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
+   "n": 1137
+  },
+  {
+   "id": "j406",
+   "ar": "مجلة تكريت للعلوم الهندسية",
+   "en": "Tikrit Journal of Engineering Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/406",
+   "n": 1133
+  },
+  {
+   "id": "j355",
+   "ar": "مجلة زانكۆ للعلوم الصرفة والتطبيقية",
+   "en": "Zanco Journal of Pure and Applied Sciences",
+   "uni": "جامعة صلاح الدين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/355",
+   "n": 1158
+  },
+  {
+   "id": "j275",
+   "ar": "مجلة جامعة كركوك للعلوم الزراعية",
+   "en": "Kirkuk University Journal For Agricultural Sciences (KUJAS)",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/275",
+   "n": 1082
+  },
+  {
+   "id": "j177",
+   "ar": "مجلة البصرة للعلوم الزراعية",
+   "en": "Basrah Journal of Agricultural Sciences",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/177",
+   "n": 968
+  },
+  {
+   "id": "j419",
+   "ar": "مجلة جامعة الانبار للعلوم القانونية والسياسية",
+   "en": "AL-ANBAR University Journal of Law and Political Sciences",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/419",
+   "n": 1079
+  },
+  {
+   "id": "j175",
+   "ar": "مجلة البصرة للابحاث البيطرية",
+   "en": "Basrah Journal of Veterinary Research",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/175",
+   "n": 1022
+  },
+  {
+   "id": "j416",
+   "ar": "مجلة جامعة الانبار للعلوم الاقتصادية والادارية",
+   "en": "AL-Anbar University journal of Economic and Administration Sciences",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/416",
+   "n": 1009
+  },
+  {
+   "id": "j336",
+   "ar": "مجلة الهندسة والتنمية المستدامة",
+   "en": "Journal of Engineering and Sustainable Development (JEASD)",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/336",
+   "n": 929
+  },
+  {
+   "id": "j136",
+   "ar": "مجلة القادسية لعلوم الحاسوب والرياضيات",
+   "en": "Journal of Al-Qadisiyah for Computer Science and Mathematics",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/136",
+   "n": 911
+  },
+  {
+   "id": "j311",
+   "ar": "مجلة الرافدين للعلوم الرياضية",
+   "en": "Al-Rafidain Journal For Sport Sciences",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/311",
+   "n": 958
+  },
+  {
+   "id": "j40",
+   "ar": "المجلة العراقية للعلوم الصيدلانية",
+   "en": "Iraqi Journal of Pharmaceutical Sciences",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/40",
+   "n": 938
+  },
+  {
+   "id": "j474",
+   "ar": "المجلة العراقية للعلوم الاحصائية",
+   "en": "IRAOI JOURNAL OF STATISTICAL SCIENCES",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/474",
+   "n": 826
+  },
+  {
+   "id": "j42",
+   "ar": "المجلة العراقية للهندسة الكيمياوية وهندسة النفط",
+   "en": "Iraqi Journal of Chemical and Petroleum Engineering",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/42",
+   "n": 825
+  },
+  {
+   "id": "j46",
+   "ar": "مجلة ابن الهيثم للعلوم الصرفة والتطبيقية",
+   "en": "Ibn Al-Haitham Journal For Pure and Applied Sciences",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/46",
+   "n": 916
+  },
+  {
+   "id": "j444",
+   "ar": "مجلة كلية التربية للبنات للعلوم الانسانية",
+   "en": "Journal of the College of Education for Girls for Humanities",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/444",
+   "n": 839
+  },
+  {
+   "id": "j576",
+   "ar": "مجلة ساوة للدراسات الانسانية",
+   "en": "Sawa Journal for Humanities",
+   "uni": "جامعة ساوة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/576",
+   "n": 875
+  },
+  {
+   "id": "j335",
+   "ar": "مجلة المستنصرية للعلوم الصيدلانية",
+   "en": "Al Mustansiriyah Journal of Pharmaceutical Sciences",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/335",
+   "n": 801
+  },
+  {
+   "id": "j215",
+   "ar": "مجلة زانكو للعلوم الطبية",
+   "en": "Zanco Journal of Medical Sciences",
+   "uni": "جامعة هولير الطبية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/215",
+   "n": 842
+  },
+  {
+   "id": "j309",
+   "ar": "مجلة الرافدين لعلوم الحاسوب والرياضيات",
+   "en": "AL-Rafidain Journal of Computer Sciences and Mathematics",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/309",
+   "n": 843
+  },
+  {
+   "id": "j445",
+   "ar": "مجلة كلية الفقه",
+   "en": "Journal of Jurisprudence Faculty",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/445",
+   "n": 769
+  },
+  {
+   "id": "j332",
+   "ar": "مجلة المستنصرية لعلوم الرياضة",
+   "en": "journal mustansiriyah of sports science",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/332",
+   "n": 828
+  },
+  {
+   "id": "j420",
+   "ar": "مجلة جامعة الانبار للغات والاداب",
+   "en": "Journal of Al_Anbar University for Language and Literature",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/420",
+   "n": 811
+  },
+  {
+   "id": "j313",
+   "ar": "مجلة دراسات اقليمية",
+   "en": "Regional Studies Journal",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/313",
+   "n": 826
+  },
+  {
+   "id": "j168",
+   "ar": "المجلة العراقية للهندسة الكهربائية والالكترونية",
+   "en": "Iraqi Journal for Electrical And Electronic Engineering",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/168",
+   "n": 723
+  },
+  {
+   "id": "j417",
+   "ar": "مجلة جامعة الانبار للعلوم البدنية والرياضية",
+   "en": "University of Anbar Sport and Physical Education Science Journal",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/417",
+   "n": 807
+  },
+  {
+   "id": "j210",
+   "ar": "مجلة ديالى للعلوم الهندسية",
+   "en": "DIYALA JOURNAL OF ENGINEERING SCIENCES",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/210",
+   "n": 795
+  },
+  {
+   "id": "j310",
+   "ar": "مجلة الرافدين للحقوق / تصدر عن كلية الحقوق جامعة الموصل",
+   "en": "alrafidain of Law",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/310",
+   "n": 780
+  },
+  {
+   "id": "j433",
+   "ar": "مجلة الكوفة الهندسية",
+   "en": "KUFA JOURNAL OF ENGINEERING",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/433",
+   "n": 721
+  },
+  {
+   "id": "j269",
+   "ar": "مجلة كربلاء للعلوم الزراعية",
+   "en": "Journal of Kerbala for Agricultural Sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/269",
+   "n": 751
+  },
+  {
+   "id": "j467",
+   "ar": "مجلة واسط للعلوم الرياضية",
+   "en": "Wasit Journal Of Sports Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/467",
+   "n": 768
+  },
+  {
+   "id": "j61",
+   "ar": "مجلة العلوم القانونية",
+   "en": "Journal of Legal Sciences",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/61",
+   "n": 725
+  },
+  {
+   "id": "j337",
+   "ar": "مجلة علوم المستنصرية",
+   "en": "Al-Mustansiriyah Journal of Science",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/337",
+   "n": 634
+  },
+  {
+   "id": "j174",
+   "ar": "مجلة البصرة الجراحية",
+   "en": "Basrah Journal of Surgery",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/174",
+   "n": 747
+  },
+  {
+   "id": "j435",
+   "ar": "مجلة الكوفة لعلوم التمريض",
+   "en": "kufa Journal for Nursing sciences",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/435",
+   "n": 733
+  },
+  {
+   "id": "j128",
+   "ar": "مجلة مركز بحوث التقنيات الاحيائية",
+   "en": "Journal of Biotechnology Research Center",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/128",
+   "n": 696
+  },
+  {
+   "id": "j133",
+   "ar": "مجلة القادسية الطبية",
+   "en": "Al-Qadisiyah Medical Journal",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/133",
+   "n": 708
+  },
+  {
+   "id": "j113",
+   "ar": "مجلة المثنى للعلوم الادارية والاقتصادية",
+   "en": "Muthanna Journal of Administrative and Economic Sciences",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/113",
+   "n": 715
+  },
+  {
+   "id": "j353",
+   "ar": "مجلة كلية الرافدين الجامعة للعلوم",
+   "en": "Al-Rafidain University College For Sciences",
+   "uni": "كلية الرافدين الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/353",
+   "n": 676
+  },
+  {
+   "id": "j391",
+   "ar": "مجلة علوم ذي قار",
+   "en": "University of Thi-Qar Journal of Science",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/391",
+   "n": 694
+  },
+  {
+   "id": "j397",
+   "ar": "مجلة العلوم الاسلامية",
+   "en": "Islamic Sciences Journal",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/397",
+   "n": 703
+  },
+  {
+   "id": "j472",
+   "ar": "المجلة العراقية الوطنية لعلوم الارض",
+   "en": "Iraqi National Journal of Earth Science",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/472",
+   "n": 694
+  },
+  {
+   "id": "j170",
+   "ar": "مجلة دراسات وبحوث التربية الرياضية",
+   "en": "Journal of Studies and Researches of Sport Education",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/170",
+   "n": 667
+  },
+  {
+   "id": "j351",
+   "ar": "مجلة الرافدين للعلوم الطبية",
+   "en": "Al-Rafidain Journal of Medical Sciences",
+   "uni": "كلية الرافدين الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/351",
+   "n": 657
+  },
+  {
+   "id": "j294",
+   "ar": "مجلة البحوث والدراسات النفطية",
+   "en": "Journal of Petroleum Research and Studies",
+   "uni": "وزارة النفط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/294",
+   "n": 622
+  },
+  {
+   "id": "j449",
+   "ar": "المجلة العراقية لهندسة العمارة والتخطيط",
+   "en": "The Iraqi Journal of Architecture and Planning",
+   "uni": "الجامعة التكنولوجية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/449",
+   "n": 647
+  },
+  {
+   "id": "j392",
+   "ar": "مجلة جامعة ذي قار للعلوم الانسانية",
+   "en": "Thi-Qar journal for human science",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/392",
+   "n": 646
+  },
+  {
+   "id": "j340",
+   "ar": "مجلة العلوم الطبية المعاصرة",
+   "en": "Journal of Contemporary Medical Sciences",
+   "uni": "مؤسسة نبع الحياة للعلوم الطبية والرعاية الصحية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/340",
+   "n": 622
+  },
+  {
+   "id": "j388",
+   "ar": "مجلة جامعة ذي قار للبحوث الزراعية",
+   "en": "Thi-Qar University Journal for Agricultural Researches",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/388",
+   "n": 634
+  },
+  {
+   "id": "j88",
+   "ar": "مجلة المعهد",
+   "en": "AL-MA’HAD",
+   "uni": "معهد العلمين للدراسات العليا",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/88",
+   "n": 622
+  },
+  {
+   "id": "j254",
+   "ar": "مجلة مداد الاداب",
+   "en": "Midad Al-Adab Refereed Journal",
+   "uni": "الجامعة العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/254",
+   "n": 635
+  },
+  {
+   "id": "j138",
+   "ar": "مجلة القادسية للعلوم الإدارية والاقتصادية",
+   "en": "AL-Qadisiyah Journal For Administrative and Economic sciences",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/138",
+   "n": 633
+  },
+  {
+   "id": "j331",
+   "ar": "مجلة المستنصرية لطب الاسنان",
+   "en": "MUSTANSIRIA DENTAL JOURNAL",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/331",
+   "n": 568
+  },
+  {
+   "id": "j205",
+   "ar": "مجلة ديالى الطبية",
+   "en": "Diyala Journal of Medicine",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/205",
+   "n": 503
+  },
+  {
+   "id": "j60",
+   "ar": "مجلة العلوم السياسية",
+   "en": "Political Sciences Journal",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/60",
+   "n": 555
+  },
+  {
+   "id": "j403",
+   "ar": "مجلة تكريت للعلوم السياسية",
+   "en": "Tikrit Journal for Political Science",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/403",
+   "n": 531
+  },
+  {
+   "id": "j439",
+   "ar": "مجلة الكوفة للعلوم الطبية البيطرية",
+   "en": "Kufa Journal For Veterinary Medical Sciences",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/439",
+   "n": 537
+  },
+  {
+   "id": "j267",
+   "ar": "مجلة كربلاء العالمية للعلوم الحديثة",
+   "en": "Karbala International Journal of Modern Science",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/267",
+   "n": 545
+  },
+  {
+   "id": "j470",
+   "ar": "مجلة واسط للعلوم والطب",
+   "en": "Journal Of Wassit For Science & Medicine",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/470",
+   "n": 555
+  },
+  {
+   "id": "j32",
+   "ar": "ALBAHITH ALALAMI",
+   "en": "ALBAHITH ALALAMI",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/32",
+   "n": 461
+  },
+  {
+   "id": "j402",
+   "ar": "مجلة تكريت للعلوم الزراعية",
+   "en": "Tikrit Journal for Agricultural Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/402",
+   "n": 538
+  },
+  {
+   "id": "j122",
+   "ar": "قضايا سياسية",
+   "en": "political issues",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/122",
+   "n": 533
+  },
+  {
+   "id": "j326",
+   "ar": "مجلة ابحاث الذكاء",
+   "en": "JOURNAL INTELLIGENCE RESEARCHES",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/326",
+   "n": 489
+  },
+  {
+   "id": "j123",
+   "ar": "مجلة الريادة للمال والاعمال",
+   "en": "ENTERPRENEURSHIP JOURNAL FOR FINANCE AND BUSINESS",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/123",
+   "n": 492
+  },
+  {
+   "id": "j95",
+   "ar": "مجلة الفارابي للعلوم الإنسانية",
+   "en": "Journal of Al-Farabi for Humanity Sciences (JFHS)",
+   "uni": "كلية الفارابي الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/95",
+   "n": 504
+  },
+  {
+   "id": "j443",
+   "ar": "مجلة جامعة الكوفة لعلوم الحياة",
+   "en": "Al-Kufa University Journal for Biology",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/443",
+   "n": 447
+  },
+  {
+   "id": "j105",
+   "ar": "مجلة كلية المعارف الجامعة",
+   "en": "Journal of Almaarif University College",
+   "uni": "كلية المعارف الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/105",
+   "n": 468
+  },
+  {
+   "id": "j315",
+   "ar": "مجلة طب الموصل",
+   "en": "Annals of the College of Medicine Mosul",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/315",
+   "n": 482
+  },
+  {
+   "id": "j323",
+   "ar": "المجلة العراقية للعلوم الاقتصادية",
+   "en": "Iraqi Journal For Economic Sciences",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/323",
+   "n": 446
+  },
+  {
+   "id": "j141",
+   "ar": "مجلة القادسية للعلوم الهندسية",
+   "en": "Al-Qadisiyah Journal for Engineering Sciences",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/141",
+   "n": 438
+  },
+  {
+   "id": "j137",
+   "ar": "مجلة القادسية لعلوم الطب البيطري",
+   "en": "Al-Qadisiyah Journal of Veterinary Medicine Sciences",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/137",
+   "n": 456
+  },
+  {
+   "id": "j67",
+   "ar": "مجلة كلية التربية للبنات",
+   "en": "Journal of the College of Education for Women",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/67",
+   "n": 440
+  },
+  {
+   "id": "j124",
+   "ar": "مجلة النهرين للعلوم",
+   "en": "Al-Nahrain Journal of Science",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/124",
+   "n": 426
+  },
+  {
+   "id": "j575",
+   "ar": "مجلة الاتقان للعلوم الانسانية",
+   "en": "journal of Al-Itqan for Human Sciences",
+   "uni": "جمعية علوم القران العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/575",
+   "n": 450
+  },
+  {
+   "id": "j140",
+   "ar": "مجلة القادسية للعلوم الصرفة",
+   "en": "Al-Qadisiyah Journal of Pure Science",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/140",
+   "n": 429
+  },
+  {
+   "id": "j415",
+   "ar": "مجلة جامعة الأنبار للعلوم الإسلامية",
+   "en": "Anbar University Journal of Islamic Sciences",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/415",
+   "n": 438
+  },
+  {
+   "id": "j203",
+   "ar": "مجلة العلوم القانونية والسياسية",
+   "en": "Journal of Juridical and Political Science",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/203",
+   "n": 440
+  },
+  {
+   "id": "j389",
+   "ar": "مجلة جامعة ذي قار للعلوم الهندسية",
+   "en": "University of Thi-Qar Journal for Engineering Sciences",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/389",
+   "n": 392
+  },
+  {
+   "id": "j423",
+   "ar": "مجلة اقتصاديات الاعمال للبحوث التطبيقية",
+   "en": "Journal of Business Economics for Applied Research",
+   "uni": "جامعة الفلوجة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/423",
+   "n": 425
+  },
+  {
+   "id": "j125",
+   "ar": "مجلة النهرين للعلوم الهندسية",
+   "en": "Al-Nahrain Journal for Engineering Sciences",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/125",
+   "n": 399
+  },
+  {
+   "id": "j36",
+   "ar": "المجلة العراقية الوطنية للاختصاصات التمريضية",
+   "en": "Iraqi National Journal of Nursing Specialties",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/36",
+   "n": 398
+  },
+  {
+   "id": "j166",
+   "ar": "المجلة العراقية للاستزراع المائي",
+   "en": "Iraqi Journal of Aquaculture",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/166",
+   "n": 386
+  },
+  {
+   "id": "j245",
+   "ar": "المجلة العراقية لعلوم الحاسبات والرياضيات",
+   "en": "Iraqi Journal for Computer Science and Mathematics",
+   "uni": "الجامعة العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/245",
+   "n": 421
+  },
+  {
+   "id": "j320",
+   "ar": "المجلة العراقية لامراض الدم",
+   "en": "Iraqi Journal of Hematology",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/320",
+   "n": 425
+  },
+  {
+   "id": "j453",
+   "ar": "مجلة سامراء للعلوم الصرفة والتطبيقية",
+   "en": "Samarra Journal of Pure and Applied Science",
+   "uni": "جامعة سامراء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/453",
+   "n": 424
+  },
+  {
+   "id": "j70",
+   "ar": "مجلة كلية العلوم الاسلامية",
+   "en": "journal of Islamic science college",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/70",
+   "n": 383
+  },
+  {
+   "id": "j69",
+   "ar": "مجلة كلية الطب الكندي",
+   "en": "Al-Kindy College Medical Journal",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/69",
+   "n": 418
+  },
+  {
+   "id": "j312",
+   "ar": "مجلة الموصل للتمريض",
+   "en": "Mosul Journal of Nursing",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/312",
+   "n": 416
+  },
+  {
+   "id": "j457",
+   "ar": "مجلة ميناء البحوث العلمية",
+   "en": "journal port science research",
+   "uni": "جامعة اوروك الاهلية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/457",
+   "n": 405
+  },
+  {
+   "id": "j427",
+   "ar": "المجلة العراقية للحاسبات والمعلوماتية",
+   "en": "Iraqi Journal for Computers and Informatics",
+   "uni": "جامعة تكنولوجيا المعلومات والاتصالات",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/427",
+   "n": 357
+  },
+  {
+   "id": "j89",
+   "ar": "مجلة إشراقات تنموية",
+   "en": "ishraqat tanmawia",
+   "uni": "مؤسسة العراقة للثقافة والتنمية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/89",
+   "n": 374
+  },
+  {
+   "id": "j56",
+   "ar": "مجلة الخوارزمي الهندسية",
+   "en": "Al-Khwarizmi Engineering Journal",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/56",
+   "n": 372
+  },
+  {
+   "id": "j71",
+   "ar": "مجلة كلية طب الاسنان بغداد",
+   "en": "Journal of Baghdad College of Dentistry",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/71",
+   "n": 385
+  },
+  {
+   "id": "j114",
+   "ar": "مجلة المثنى للعلوم الزراعية",
+   "en": "Jornal of Al-Muthanna for Agricultural Sciences",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/114",
+   "n": 366
+  },
+  {
+   "id": "j468",
+   "ar": "مجلة واسط للعلوم الصرفة",
+   "en": "Wasit Journal for Pure Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/468",
+   "n": 377
+  },
+  {
+   "id": "j37",
+   "ar": "المجلة العراقية لبحوث السوق وحماية المستهلك",
+   "en": "Iraqi Journal of Market Research and Consumer Protection",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/37",
+   "n": 371
+  },
+  {
+   "id": "j436",
+   "ar": "مجلة الكوفة لعلوم الكيمياء",
+   "en": "JOURNAL OF KUFA FOR CHEMICAL SCIENCES",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/436",
+   "n": 360
+  },
+  {
+   "id": "j156",
+   "ar": "مجلة علوم التربية الرياضية",
+   "en": "Sciences Journal Of Physical Education",
+   "uni": "جامعة بابل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/156",
+   "n": 371
+  },
+  {
+   "id": "j405",
+   "ar": "مجلة تكريت للعلوم الصيدلانية",
+   "en": "Tikrit Journal of Pharmaceutical Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/405",
+   "n": 362
+  },
+  {
+   "id": "j469",
+   "ar": "مجلة واسط للعلوم الهندسية",
+   "en": "Wasit Journal of Engineering Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/469",
+   "n": 367
+  },
+  {
+   "id": "j139",
+   "ar": "مجلة القادسية للعلوم الزراعية",
+   "en": "Al-Qadisiyah Journal For Agriculture Sciences",
+   "uni": "جامعة القادسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/139",
+   "n": 345
+  },
+  {
+   "id": "j297",
+   "ar": "مجلة ميسان لعلوم التربية البدنية",
+   "en": "Misan Journal for Physical Education Sciences",
+   "uni": "جامعة ميسان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/297",
+   "n": 329
+  },
+  {
+   "id": "j513",
+   "ar": "مجلة اشور للعلوم القانونية والسياسية",
+   "en": "Ashur Journal for Legal and Political Studies",
+   "uni": "الجمعية العراقية للعلوم القانونية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/513",
+   "n": 309
+  },
+  {
+   "id": "j399",
+   "ar": "مجلة تكريت لعلوم طب الاسنان",
+   "en": "Tikrit Journal for Dental Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/399",
+   "n": 374
+  },
+  {
+   "id": "j330",
+   "ar": "مجلة المستنصرية الطبية",
+   "en": "Mustansiriya Medical Journal",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/330",
+   "n": 313
+  },
+  {
+   "id": "j481",
+   "ar": "المجلة العراقية للهندسة المدنية",
+   "en": "Iraqi Journal of Civil Engineering",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/481",
+   "n": 312
+  },
+  {
+   "id": "j384",
+   "ar": "مجلة كلية التربية للعلوم الصرفة جامعة ذي قار",
+   "en": "Journal of Education for Pure Science-University of Thi-Qar",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/384",
+   "n": 284
+  },
+  {
+   "id": "j195",
+   "ar": "مجلة بلاد الرافدين للعلوم الانسانية والاجتماعية",
+   "en": "Bilad Alrafidain Journal of Humanities and Social Science",
+   "uni": "كلية بلاد الرافدين الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/195",
+   "n": 300
+  },
+  {
+   "id": "j484",
+   "ar": "مجلة الأنبار للعلوم الهندسية",
+   "en": "Anbar Journal of Engineering Sciences",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/484",
+   "n": 291
+  },
+  {
+   "id": "j322",
+   "ar": "المجلة العراقية للسرطان والوراثة الطبية",
+   "en": "Iraqi Journal of Cancer and Medical Genetics",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/322",
+   "n": 266
+  },
+  {
+   "id": "j45",
+   "ar": "مجلة كلية اللغات",
+   "en": "Journal of the College of Languages",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/45",
+   "n": 256
+  },
+  {
+   "id": "j304",
+   "ar": "آثار الرافدين",
+   "en": "Athar al-rafedain",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/304",
+   "n": 271
+  },
+  {
+   "id": "j302",
+   "ar": "دراسات موصلية",
+   "en": "Dirasat Mosiliya",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/302",
+   "n": 272
+  },
+  {
+   "id": "j319",
+   "ar": "المجلة السياسية والدولية",
+   "en": "The International and Political Journal",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/319",
+   "n": 261
+  },
+  {
+   "id": "j386",
+   "ar": "مجلة جامعة ذي قار العلمية",
+   "en": "Univesity of Thi-Qar Journal",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/386",
+   "n": 265
+  },
+  {
+   "id": "j103",
+   "ar": "مجلة الكتاب للعلوم الصرفة",
+   "en": "Al-Kitab Journal for Pure Sciences",
+   "uni": "جامعة الكتاب",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/103",
+   "n": 247
+  },
+  {
+   "id": "j462",
+   "ar": "مجلة الكوت للعلوم الاقتصادية والادارية",
+   "en": "Al Kut Journal of Economics and Administrative Sciences",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/462",
+   "n": 262
+  },
+  {
+   "id": "j185",
+   "ar": "مجلة وادي الرافدين لعلوم البحار",
+   "en": "Mesopotamian Journal of Marine Science",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/185",
+   "n": 223
+  },
+  {
+   "id": "j438",
+   "ar": "مجلة الكوفة للعلوم الزراعية",
+   "en": "Kufa Journal for Agricultural Sciences",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/438",
+   "n": 214
+  },
+  {
+   "id": "j276",
+   "ar": "مجلة كركوك للعلوم الطبية",
+   "en": "Kirkuk Journal of Medical Sciences",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/276",
+   "n": 253
+  },
+  {
+   "id": "j72",
+   "ar": "مجلة متحف التاريخ الطبيعي العراقي",
+   "en": "Bulletin of the Iraq Natural History Museum",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/72",
+   "n": 230
+  },
+  {
+   "id": "j176",
+   "ar": "مجلة البصرة للعلوم",
+   "en": "Basrah Journal of Science",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/176",
+   "n": 210
+  },
+  {
+   "id": "j130",
+   "ar": "مجلة النور للدراسات الانسانية",
+   "en": "Al-Noor Journal for Humanities",
+   "uni": "جامعة النور",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/130",
+   "n": 225
+  },
+  {
+   "id": "j394",
+   "ar": "المجلة الطبية لجامعة تكريت",
+   "en": "The Medical Journal of Tikrit University",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/394",
+   "n": 228
+  },
+  {
+   "id": "j454",
+   "ar": "مجلة السليمانية للعلوم الهندسية",
+   "en": "Sulaimania Journal for Engineering Sciences",
+   "uni": "جامعة السليمانية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/454",
+   "n": 242
+  },
+  {
+   "id": "j482",
+   "ar": "مجلة الأنبار الطبية",
+   "en": "Al- Anbar Medical Journal",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/482",
+   "n": 243
+  },
+  {
+   "id": "j222",
+   "ar": "مجلة كلية الامام الكاظم (ع)",
+   "en": "Journal of Imam Al-Kadhum College",
+   "uni": "كلية الامام الكاظم (ع)",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/222",
+   "n": 231
+  },
+  {
+   "id": "j480",
+   "ar": "المجلة العراقية لدراسات الصحراء",
+   "en": "IRAQI JOURNAL OF DESERT STUDIES",
+   "uni": "جامعة الانبار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/480",
+   "n": 238
+  },
+  {
+   "id": "j66",
+   "ar": "مجلة دراسات محاسبية ومالية",
+   "en": "Journal of Accounting and Financial Studies",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/66",
+   "n": 235
+  },
+  {
+   "id": "j209",
+   "ar": "مجلة ديالى للعلوم الزراعية",
+   "en": "Diyala Agricultural Sciences Journal",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/209",
+   "n": 229
+  },
+  {
+   "id": "j441",
+   "ar": "مجلة الكوفة للفيزياء",
+   "en": "Journal of Kufa - physics",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/441",
+   "n": 207
+  },
+  {
+   "id": "j334",
+   "ar": "مجلة المستنصرية للعلوم الصرفة و التطبيقية",
+   "en": "Mustansiriyah journal of pure and applied sciences",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/334",
+   "n": 185
+  },
+  {
+   "id": "j229",
+   "ar": "المجلة العراقية للعلوم السياسية",
+   "en": "Iraqi Journal Of Political Science",
+   "uni": "الجمعية العراقية للعلوم السياسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/229",
+   "n": 218
+  },
+  {
+   "id": "j115",
+   "ar": "مجلة المثنى للعلوم الصرفة",
+   "en": "Muthanna Journal of Pure Science (MJPS)",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/115",
+   "n": 199
+  },
+  {
+   "id": "j289",
+   "ar": "المجلة العراقية للبحوث الصناعية",
+   "en": "Iraqi Journal of Industrial Research",
+   "uni": "وزارة الصناعة والمعادن",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/289",
+   "n": 214
+  },
+  {
+   "id": "j432",
+   "ar": "مجلة الكوفة الطبية",
+   "en": "KUFA MEDICAL JOURNAL",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/432",
+   "n": 196
+  },
+  {
+   "id": "j266",
+   "ar": "مجلة كربلاء الطبية",
+   "en": "Karbala Journal of Medicine",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/266",
+   "n": 206
+  },
+  {
+   "id": "j172",
+   "ar": "مجلة ابحاث البصرة للعلوم الأنسانية",
+   "en": "Journal of Basra researches for Human Sciences",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/172",
+   "n": 196
+  },
+  {
+   "id": "j97",
+   "ar": "مجلة الفارابي للعلوم الهندسية",
+   "en": "Al-Farabi Journal of Engineering Sciences",
+   "uni": "كلية الفارابي الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/97",
+   "n": 203
+  },
+  {
+   "id": "j325",
+   "ar": "مجلة آداب المستنصرية",
+   "en": "Mustansiriyah Journal of Arts",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/325",
+   "n": 192
+  },
+  {
+   "id": "j347",
+   "ar": "مجلة الجامعة التقنية الشمالية للهندسة والتكنولوجيا",
+   "en": "NTU Journal of Engineering and Technology",
+   "uni": "الجامعة التقنية الشمالية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/347",
+   "n": 177
+  },
+  {
+   "id": "j424",
+   "ar": "مجلة الانبار للعلوم البيطرية",
+   "en": "Al-Anbar Journal of Veterinary Sciences",
+   "uni": "جامعة الفلوجة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/424",
+   "n": 178
+  },
+  {
+   "id": "j548",
+   "ar": "مجلة ساوة للعلوم الطبية",
+   "en": "Sawa Medical Journal",
+   "uni": "جامعة ساوة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/548",
+   "n": 200
+  },
+  {
+   "id": "j274",
+   "ar": "مجلة جامعة كركوك للعلوم الادارية والاقتصادية",
+   "en": "University of Kirkuk Journal For Administrative and Economic Science",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/274",
+   "n": 191
+  },
+  {
+   "id": "j296",
+   "ar": "مجلة ابحاث ميسان",
+   "en": "Journal of Misan Researches",
+   "uni": "جامعة ميسان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/296",
+   "n": 179
+  },
+  {
+   "id": "j214",
+   "ar": "مجلة حمورابي للدراسات",
+   "en": "Hammurabi journal for studies",
+   "uni": "مركز حمورابي للبحوث والدراسات الاستراتيجية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/214",
+   "n": 170
+  },
+  {
+   "id": "j204",
+   "ar": "مجلة الفتح",
+   "en": "Al-Fatih journal",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/204",
+   "n": 176
+  },
+  {
+   "id": "j421",
+   "ar": "مجلة دهوك الطبية",
+   "en": "Duhok Medical Journal",
+   "uni": "جامعة دهوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/421",
+   "n": 173
+  },
+  {
+   "id": "j129",
+   "ar": "مجلة النسور للعلوم الطبية",
+   "en": "Al-Nisour Journal for Medical Sciences",
+   "uni": "كلية النسور الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/129",
+   "n": 185
+  },
+  {
+   "id": "j277",
+   "ar": "مجلة كلية القانون للعلوم القانونية والسياسية",
+   "en": "Journal of college of Law for Legal and Political Sciences",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/277",
+   "n": 181
+  },
+  {
+   "id": "j543",
+   "ar": "مجلة كربلاء للعلوم الطبية البيطرية",
+   "en": "Kerbala Journal of Veterinary Medical Sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/543",
+   "n": 183
+  },
+  {
+   "id": "j119",
+   "ar": "المجلة العراقية لتكنولجيا المعلومات والاتصالات",
+   "en": "Iraqi Journal of Information and communication technology",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/119",
+   "n": 153
+  },
+  {
+   "id": "j126",
+   "ar": "مجلة بغداد للكيمياء الحياتية وعلوم الحياة التطبيقية",
+   "en": "Baghdad Journal of Biochemistry and Applied Biological Sciences",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/126",
+   "n": 174
+  },
+  {
+   "id": "j303",
+   "ar": "مجلة كلية العلوم الاسلامية",
+   "en": "Journal of the College of Islamic Sciences",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/303",
+   "n": 177
+  },
+  {
+   "id": "j465",
+   "ar": "مجلة واسط لعلوم الحاسوب والرياضيات",
+   "en": "Wasit Journal of Computer and Mathematics Science",
+   "uni": "جامعة واسط",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/465",
+   "n": 179
+  },
+  {
+   "id": "j171",
+   "ar": "مجلة ابحاث البصرة ( العلميات)",
+   "en": "Journal of Basrah Researches (Sciences)",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/171",
+   "n": 165
+  },
+  {
+   "id": "j346",
+   "ar": "مجلة الجامعة التقنية الشمالية للعلوم الصرفة",
+   "en": "NTU Journal of Pure Sciences",
+   "uni": "الجامعة التقنية الشمالية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/346",
+   "n": 154
+  },
+  {
+   "id": "j376",
+   "ar": "مجلة المحقق",
+   "en": "Al-Muhaqqiq Journal",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/376",
+   "n": 171
+  },
+  {
+   "id": "j425",
+   "ar": "مجلة الباحث للعلوم الاسلامية",
+   "en": "Researcher Journal For Islamic Sciences",
+   "uni": "جامعة الفلوجة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/425",
+   "n": 159
+  },
+  {
+   "id": "j345",
+   "ar": "مجلة الجامعة التقنية الشمالية للعلوم الزراعية والبيطرية",
+   "en": "NTU Journal of Agricultural and Veterinary Sciences",
+   "uni": "الجامعة التقنية الشمالية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/345",
+   "n": 146
+  },
+  {
+   "id": "j201",
+   "ar": "خزائن للعلوم الاقتصادية والإدارية",
+   "en": "Khazayin of Economic and Administrative Sciences",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/201",
+   "n": 165
+  },
+  {
+   "id": "j111",
+   "ar": "مجلة المثنى الطبية",
+   "en": "Muthanna Medical Journal",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/111",
+   "n": 155
+  },
+  {
+   "id": "j528",
+   "ar": "مجلة اداب كركوك",
+   "en": "Kirkuk Journal of Arts",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/528",
+   "n": 163
+  },
+  {
+   "id": "j208",
+   "ar": "مجلة ديالى للعلوم البيطرية",
+   "en": "Diyala Journal for Veterinary Sciences",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/208",
+   "n": 161
+  },
+  {
+   "id": "j401",
+   "ar": "مجلة تكريت للعلوم البيطرية",
+   "en": "Tikrit Journal of Veterinary Sciences",
+   "uni": "جامعة تكريت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/401",
+   "n": 156
+  },
+  {
+   "id": "j369",
+   "ar": "مجلة البحوث والدراسات الاسلامية",
+   "en": "Research and Islamic Studies Journal",
+   "uni": "ديوان الوقف السني",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/369",
+   "n": 158
+  },
+  {
+   "id": "j426",
+   "ar": "مجلة الباحث للعلوم القانونية",
+   "en": "Journal of Researcher for Legal Sciences",
+   "uni": "جامعة الفلوجة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/426",
+   "n": 139
+  },
+  {
+   "id": "j81",
+   "ar": "مجلة الباهر للعلوم الهندسية والصرفة",
+   "en": "Al-Bahir Journal for Engineering and Pure Sciences",
+   "uni": "العتبة العباسية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/81",
+   "n": 157
+  },
+  {
+   "id": "j270",
+   "ar": "مجلة كربلاء للعلوم الصيدلانية",
+   "en": "kerbala journal of pharmaceutical sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/270",
+   "n": 151
+  },
+  {
+   "id": "j273",
+   "ar": "مجلة جامعة كركوك للدراسات الانسانية",
+   "en": "Journal of Kirkuk University Humanity Studies",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/273",
+   "n": 246
+  },
+  {
+   "id": "j299",
+   "ar": "مجلة ميسان للدراسات القانونية المقارنة",
+   "en": "Journal of Misan Comparative Legal Studies",
+   "uni": "جامعة ميسان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/299",
+   "n": 142
+  },
+  {
+   "id": "j317",
+   "ar": "مجلة فنون الرافدين",
+   "en": "Fnon Al-Rafidayn Journal",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/317",
+   "n": 150
+  },
+  {
+   "id": "j118",
+   "ar": "المجلة العراقية لبحوث الأجنة والعقم",
+   "en": "Iraqi Journal of Embryos and Infertility Researches",
+   "uni": "جامعة النهرين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/118",
+   "n": 125
+  },
+  {
+   "id": "j524",
+   "ar": "مجلة دجلة للعلوم الهندسية",
+   "en": "Dijlah Journal of Engineering Sciences",
+   "uni": "كلية دجلة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/524",
+   "n": 139
+  },
+  {
+   "id": "j235",
+   "ar": "نسق",
+   "en": "Nasaq",
+   "uni": "الجمعية العراقية للدراسات التربوية والنفسية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/235",
+   "n": 3
+  },
+  {
+   "id": "j218",
+   "ar": "مجلة كلية الحلة الجامعة للعلوم الطبية",
+   "en": "Hilla university college Journal For Medical Science",
+   "uni": "كلية الحلة الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/218",
+   "n": 135
+  },
+  {
+   "id": "j54",
+   "ar": "مجلة التراث العلمي العربي",
+   "en": "Arab Scientific Heritage Journal",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/54",
+   "n": 123
+  },
+  {
+   "id": "j344",
+   "ar": "مجلة الجامعة التقنية الشمالية للعلوم الادارية والانسانية",
+   "en": "NTU Journal for Administrative and Human Sciences",
+   "uni": "الجامعة التقنية الشمالية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/344",
+   "n": 101
+  },
+  {
+   "id": "j390",
+   "ar": "مجلة ذي قار الطبية",
+   "en": "Thi-Qar Medical Journal",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/390",
+   "n": 133
+  },
+  {
+   "id": "j378",
+   "ar": "مجلة دواة",
+   "en": "Journal Dawat",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/378",
+   "n": 130
+  },
+  {
+   "id": "j223",
+   "ar": "مجلة بلاد مابين النهرين للامن السيبراني",
+   "en": "Mesopotamian Journal of CyberSecurity",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/223",
+   "n": 128
+  },
+  {
+   "id": "j112",
+   "ar": "مجلة المثنى لعلوم التربية الرياضية",
+   "en": "Al-Muthanna Journal of Sport education Sciences",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/112",
+   "n": 125
+  },
+  {
+   "id": "j102",
+   "ar": "مجلة الكتاب للعلوم الانسانية",
+   "en": "Al-Kitab Journal for Human Sciences",
+   "uni": "جامعة الكتاب",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/102",
+   "n": 118
+  },
+  {
+   "id": "j104",
+   "ar": "مجلة الكنوز العلمية",
+   "en": "Al-Kunooze Scientific Journal",
+   "uni": "كلية الكنوز الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/104",
+   "n": 118
+  },
+  {
+   "id": "j290",
+   "ar": "مجلة الجيولوجيا والتعدين العراقية",
+   "en": "Iraqi Bulletin of Geology and Mining",
+   "uni": "وزارة الصناعة والمعادن",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/290",
+   "n": 118
+  },
+  {
+   "id": "j76",
+   "ar": "مجلة السلام للهندسة والتكنولوجيا",
+   "en": "Al-Salam Journal for Engineering and Technology",
+   "uni": "كلية السلام الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/76",
+   "n": 117
+  },
+  {
+   "id": "j556",
+   "ar": "مجلة سومر للعلوم القانونية",
+   "en": "Sumer Journal of Legal Sciences",
+   "uni": "جامعة سومر",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/556",
+   "n": 117
+  },
+  {
+   "id": "j94",
+   "ar": "مجلة كلية الاسراء للعلوم الهندسية",
+   "en": "Al-Esraa university college journal for Engineering Sciences",
+   "uni": "كلية الاسراء الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/94",
+   "n": 116
+  },
+  {
+   "id": "j259",
+   "ar": "كربلاء للعلوم الهندسية",
+   "en": "Kerbala Journal for Engineering Sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/259",
+   "n": 97
+  },
+  {
+   "id": "j83",
+   "ar": "مجلة العميد",
+   "en": "AL-AMEED JOURNAL",
+   "uni": "العتبة العباسية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/83",
+   "n": 104
+  },
+  {
+   "id": "j458",
+   "ar": "مجلة مراس",
+   "en": "Meras journal",
+   "uni": "جامعة وارث الانبياء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/458",
+   "n": 111
+  },
+  {
+   "id": "j91",
+   "ar": "مجلة جامعة البيان للدراسات والبحوث القانونية",
+   "en": "Albayan University Journal for Legal Studies and Research",
+   "uni": "جامعة البيان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/91",
+   "n": 102
+  },
+  {
+   "id": "j233",
+   "ar": "مجلة طب الفم والاسنان",
+   "en": "Journal of Oral and Dental Research",
+   "uni": "الجمعية العراقية لبحوث طب الفم",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/233",
+   "n": 111
+  },
+  {
+   "id": "j226",
+   "ar": "المجلة العراقية الوطنية للطب",
+   "en": "Iraqi National journal of Medicine",
+   "uni": "الجمعية العراقية للبحوث والدراسات الطبية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/226",
+   "n": 93
+  },
+  {
+   "id": "j527",
+   "ar": "مجلة دجلة للعلوم الطبية",
+   "en": "Dijlah Journal of Medical Sciences",
+   "uni": "كلية دجلة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/527",
+   "n": 98
+  },
+  {
+   "id": "j162",
+   "ar": "آداب البصرة",
+   "en": "ADAB AL-BASRAH",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/162",
+   "n": 105
+  },
+  {
+   "id": "j413",
+   "ar": "مجلة معين للعلوم الطبية",
+   "en": "Maaen Journal for Medical Sciences",
+   "uni": "جامعة الكفيل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/413",
+   "n": 107
+  },
+  {
+   "id": "j387",
+   "ar": "مجلة جامعة ذي قار لعلوم التربية البدنية",
+   "en": "Thi-Qar journal of physical education and sports science",
+   "uni": "جامعة ذي قار",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/387",
+   "n": 101
+  },
+  {
+   "id": "j93",
+   "ar": "مجلة كلية الاسراء للعلوم الطبية",
+   "en": "Al-Esraa university college journal for medical sciences",
+   "uni": "كلية الاسراء الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/93",
+   "n": 101
+  },
+  {
+   "id": "j343",
+   "ar": "مجلة الجامعة التقنية الشمالية للطاقات المتجددة",
+   "en": "NTU Journal of Renewable Energy",
+   "uni": "الجامعة التقنية الشمالية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/343",
+   "n": 89
+  },
+  {
+   "id": "j43",
+   "ar": "المجلة العراقية لليزر",
+   "en": "Iraqi Journal of Laser",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/43",
+   "n": 83
+  },
+  {
+   "id": "j220",
+   "ar": "مجلة الكاظم لعلوم الحاسوب",
+   "en": "Alkadhim Journal for Computer Science",
+   "uni": "كلية الامام الكاظم (ع)",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/220",
+   "n": 89
+  },
+  {
+   "id": "j99",
+   "ar": "مجلة بحوث مستقبلية",
+   "en": "Journal of Prospective Researches",
+   "uni": "كلية الحدباء الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/99",
+   "n": 93
+  },
+  {
+   "id": "j75",
+   "ar": "مجلة السلام للعلوم الطبية",
+   "en": "Al-Salam Journal for Medical Science",
+   "uni": "كلية السلام الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/75",
+   "n": 89
+  },
+  {
+   "id": "j196",
+   "ar": "مجلة بلاد الرافدين للعلوم الهندسية والتكنولوجيا",
+   "en": "Bilad Alrafidain Journal for Engineering Science and Technology (BAJEST)",
+   "uni": "كلية بلاد الرافدين الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/196",
+   "n": 89
+  },
+  {
+   "id": "j565",
+   "ar": "مجلة بلاد مابين النهرين لعلوم الحاسوب",
+   "en": "Mesopotamian Journal of Computer Science",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/565",
+   "n": 87
+  },
+  {
+   "id": "j533",
+   "ar": "مجلة الرافدين للعلوم السياسية",
+   "en": "Al-Rafidain Journal of Political Science",
+   "uni": "جامعة الموصل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/533",
+   "n": 78
+  },
+  {
+   "id": "j217",
+   "ar": "مجلة دامو لعلوم الرياضة",
+   "en": "Damo Journal of Sports Sciences",
+   "uni": "كلية الحلة الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/217",
+   "n": 84
+  },
+  {
+   "id": "j146",
+   "ar": "مجلة كلية القلم الجامعة",
+   "en": "JOURNAL OF AL-QALAM UNIVERSITY COLLEGE",
+   "uni": "كلية القلم الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/146",
+   "n": 82
+  },
+  {
+   "id": "j530",
+   "ar": "مجلة العلوم التقنية الهندسية",
+   "en": "AUIQ Technical Engineering Science",
+   "uni": "جامعة العين العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/530",
+   "n": 82
+  },
+  {
+   "id": "j212",
+   "ar": "مجلة دجلة",
+   "en": "Dijlah Journal",
+   "uni": "كلية دجلة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/212",
+   "n": 81
+  },
+  {
+   "id": "j272",
+   "ar": "مجلة كركوك للعلوم",
+   "en": "Kirkuk Journal of Science",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/272",
+   "n": 81
+  },
+  {
+   "id": "j244",
+   "ar": "مجلة الاحصائيين العراقيين",
+   "en": "Iraqi Statisticians Journal",
+   "uni": "الجمعية العراقية للعلوم الاحصائية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/244",
+   "n": 75
+  },
+  {
+   "id": "j98",
+   "ar": "مجلة الفرات للابتكارات في هندسة الالكترونيات والحاسوب",
+   "en": "Al-Furat Journal of Innovations in Electronics and Computer Engineering",
+   "uni": "جامعة الفرات الاوسط التقنية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/98",
+   "n": 77
+  },
+  {
+   "id": "j321",
+   "ar": "المجلة العراقية لطب المجتمع",
+   "en": "IRAQI JOURNAL OF COMMUNITY MEDICINE",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/321",
+   "n": 79
+  },
+  {
+   "id": "j494",
+   "ar": "مجلة النظام البيولوجي التكميلي",
+   "en": "Complementary Biological System Journal",
+   "uni": "جامعة العين العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/494",
+   "n": 78
+  },
+  {
+   "id": "j324",
+   "ar": "مجلة المستنصرية للدراسات العربية والدولية",
+   "en": "AL-Mostansiriyah journal for arabic and international studies",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/324",
+   "n": 76
+  },
+  {
+   "id": "j557",
+   "ar": "مجلة العلوم الطبية والبيولوجية الفموية",
+   "en": "Journal of Medical and Oral Biosciences",
+   "uni": "الجامعة العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/557",
+   "n": 72
+  },
+  {
+   "id": "j255",
+   "ar": "مجلة العلوم والتطبيقات الهندسية",
+   "en": "Journal of Science and Engineering Applications",
+   "uni": "الجامعة الاسلامية / النجف الاشرف",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/255",
+   "n": 76
+  },
+  {
+   "id": "j452",
+   "ar": "مجلة سامراء للبحوث والعلوم الهندسية",
+   "en": "Samarra Journal of Engineering Science and Research",
+   "uni": "جامعة سامراء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/452",
+   "n": 64
+  },
+  {
+   "id": "j526",
+   "ar": "مجلة بلاد مابين النهرين للذكاء الاصطناعي في الرعاية الصحية",
+   "en": "Mesopotamian Journal of Artificial Intelligence in Healthcare",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/526",
+   "n": 76
+  },
+  {
+   "id": "j411",
+   "ar": "مجلة جامعة اهل البيت الطبية",
+   "en": "Ahl al-Bayt Medical University Journal",
+   "uni": "جامعة اهل البيت",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/411",
+   "n": 68
+  },
+  {
+   "id": "j447",
+   "ar": "المجلة العراقية لبحوث النفط والغاز",
+   "en": "Iraqi Journal of Oil and Gas Research",
+   "uni": "الجامعة التكنولوجية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/447",
+   "n": 73
+  },
+  {
+   "id": "j518",
+   "ar": "مجلة كربلاء للعلوم التمريضية والصحية",
+   "en": "Kerbala Journal of Nursing and Health Sciences",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/518",
+   "n": 68
+  },
+  {
+   "id": "j562",
+   "ar": "Al-Iraqia Medical College Journal",
+   "en": "Al-Iraqia Medical College Journal",
+   "uni": "الجامعة العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/562",
+   "n": 60
+  },
+  {
+   "id": "j53",
+   "ar": "مجلة البحوث التربوية والنفسية",
+   "en": "Journal Of Educational and Psychological Researches",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/53",
+   "n": 70
+  },
+  {
+   "id": "j271",
+   "ar": "علوم النباتات الطبية والصناعية",
+   "en": "Journal of Medicinal and Industrial Plant Sciences",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/271",
+   "n": 72
+  },
+  {
+   "id": "j520",
+   "ar": "مجلة النور لدراسات الاعلام الرقمي",
+   "en": "Al-Noor Journal for Digital Media Studies",
+   "uni": "جامعة النور",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/520",
+   "n": 66
+  },
+  {
+   "id": "j555",
+   "ar": "مجلة الامين للعلوم الانسانية",
+   "en": "Al-Amin Journal for Humanities",
+   "uni": "جامعة الامين",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/555",
+   "n": 58
+  },
+  {
+   "id": "j73",
+   "ar": "مجلة مركز الدراسات الفلسطينية",
+   "en": "Journal of the Center Palestine Studies",
+   "uni": "جامعة بغداد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/73",
+   "n": 63
+  },
+  {
+   "id": "j442",
+   "ar": "مجلة اللغة العربية وادابها",
+   "en": "Journal of Arabic Language and Literature",
+   "uni": "جامعة الكوفة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/442",
+   "n": 56
+  },
+  {
+   "id": "j216",
+   "ar": "مجلة كلية التراث الجامعة",
+   "en": "Journal Of AL-Turath University College",
+   "uni": "كلية التراث الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/216",
+   "n": 60
+  },
+  {
+   "id": "j184",
+   "ar": "مجلة فنون البصرة",
+   "en": "Basrah Arts Journal",
+   "uni": "جامعة البصرة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/184",
+   "n": 58
+  },
+  {
+   "id": "j373",
+   "ar": "المجلة العراقية للعلوم الطبيعية وتقنية النانو",
+   "en": "Iraqi Journal of Natural Sciences and Nanotechnology",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/373",
+   "n": 53
+  },
+  {
+   "id": "j455",
+   "ar": "مجلة جامعة سومر للعلوم الانساتية",
+   "en": "Sumer University Journal for humanity science",
+   "uni": "جامعة سومر",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/455",
+   "n": 55
+  },
+  {
+   "id": "j579",
+   "ar": "مجلة ارابخا للدراسات التاريخية والاثاريه والانثروبولوجيه",
+   "en": "journal of arapkha for historical , archaeological and anthropological studies",
+   "uni": "جامعة كركوك",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/579",
+   "n": 55
+  },
+  {
+   "id": "j248",
+   "ar": "مجلة الدراسات الاقتصادية والادارية ( مجلة الدنانير سابقا )",
+   "en": "ECONOMICS AND ADMINISTRATIVE STUDIES JOURNAL (EASJ) (formerly AL-DANANEER JOURNAL)",
+   "uni": "الجامعة العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/248",
+   "n": 47
+  },
+  {
+   "id": "j540",
+   "ar": "مجلة ميسان للدراسات السياسية والدولية",
+   "en": "Misan Journal of Political and International Studies",
+   "uni": "جامعة ميسان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/540",
+   "n": 52
+  },
+  {
+   "id": "j360",
+   "ar": "المجلة العراقية للحوسبة الذكية والمعلوماتية",
+   "en": "Iraqi Journal of Intelligent Computing and Informatics",
+   "uni": "كلية شط العرب الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/360",
+   "n": 50
+  },
+  {
+   "id": "j571",
+   "ar": "مجلة ريادة النمو",
+   "en": "Growth Leadership Journal",
+   "uni": "كلية الامام الكاظم (ع)",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/571",
+   "n": 45
+  },
+  {
+   "id": "j77",
+   "ar": "مجلة الزهراء للعلوم الصحية والطبية",
+   "en": "Al-Zahraa Journal for Health and Medical Sciences",
+   "uni": "وزارة الاعمار والاسكان والبلديات العامة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/77",
+   "n": 47
+  },
+  {
+   "id": "j573",
+   "ar": "مجلة التراث الطبية",
+   "en": "al-turath Medical Journal",
+   "uni": "جامعه التراث",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/573",
+   "n": 44
+  },
+  {
+   "id": "j110",
+   "ar": "مجلة المستقبل للعلوم الصيدلانية و الطبية",
+   "en": "Al-Mustaqbal Journal of Pharmaceuticals and Medical Sciences",
+   "uni": "جامعة المستقبل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/110",
+   "n": 46
+  },
+  {
+   "id": "j375",
+   "ar": "مجلة السبط",
+   "en": "AL-SSEBT JOURNAL",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/375",
+   "n": 46
+  },
+  {
+   "id": "j532",
+   "ar": "مجلة درر للدراسات الاسلامية",
+   "en": "Durar journal of Islamic studies",
+   "uni": "جامعة ديالى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/532",
+   "n": 45
+  },
+  {
+   "id": "j84",
+   "ar": "مجلة تسليم",
+   "en": "TASLEEM JOURNAL",
+   "uni": "العتبة العباسية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/84",
+   "n": 40
+  },
+  {
+   "id": "j300",
+   "ar": "مجلة ميسان للعلوم الهندسية",
+   "en": "Misan Journal of Engineering Sciences",
+   "uni": "جامعة ميسان",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/300",
+   "n": 38
+  },
+  {
+   "id": "j371",
+   "ar": "الدليل",
+   "en": "Al-Daleel",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/371",
+   "n": 42
+  },
+  {
+   "id": "j542",
+   "ar": "مجلة النور لتكنولوجيا المعلومات والامن السيبراني",
+   "en": "Al-Noor Journal for Information Technology and Cybersecurity",
+   "uni": "جامعة النور",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/542",
+   "n": 39
+  },
+  {
+   "id": "j117",
+   "ar": "مجلة اوروك للعلوم الانسانية",
+   "en": "URUK FOR HUMANITIES",
+   "uni": "جامعة المثنى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/117",
+   "n": 37
+  },
+  {
+   "id": "j587",
+   "ar": "مجلة التراث لعلوم الحياة",
+   "en": "Al-Turath Journal for Biology",
+   "uni": "جامعه التراث",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/587",
+   "n": 40
+  },
+  {
+   "id": "j374",
+   "ar": "مجلة الاربعين",
+   "en": "AL ARBA'IN",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/374",
+   "n": 38
+  },
+  {
+   "id": "j96",
+   "ar": "مجلة الفارابي للعلوم الطبية",
+   "en": "Journal of Al-Farabi for Medical Sciences",
+   "uni": "كلية الفارابي الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/96",
+   "n": 35
+  },
+  {
+   "id": "j412",
+   "ar": "مجلة العميد للأبحاث الطبية و العلوم الصحية",
+   "en": "Al-Ameed Journal for Medical Research and Health Sciences",
+   "uni": "جامعة العميد",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/412",
+   "n": 34
+  },
+  {
+   "id": "j519",
+   "ar": "مجلة الحوسبة المرنة وتطبيقات الحاسوب",
+   "en": "Journal of Soft Computing and Computer Applications",
+   "uni": "الجامعة التكنولوجية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/519",
+   "n": 32
+  },
+  {
+   "id": "j197",
+   "ar": "مجلة اليرموك",
+   "en": "AL-Yarmouk Journal",
+   "uni": "كلية اليرموك الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/197",
+   "n": 31
+  },
+  {
+   "id": "j541",
+   "ar": "Bio Med Vision Journal",
+   "en": "Bio Med Vision Journal",
+   "uni": "جامعة النور",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/541",
+   "n": 31
+  },
+  {
+   "id": "j109",
+   "ar": "مجلة المستقبل للاستدامة في العلوم الهندسية",
+   "en": "Al-Mustaqbal Journal of Sustainability in Engineering Sciences",
+   "uni": "جامعة المستقبل",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/109",
+   "n": 30
+  },
+  {
+   "id": "j535",
+   "ar": "المجلة العراقية للعلوم الطبية والصحية",
+   "en": "Iraqi Journal of Medical and Health Sciences",
+   "uni": "الجامعة التقنية الوسطى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/535",
+   "n": 25
+  },
+  {
+   "id": "j284",
+   "ar": "مجلة التقني",
+   "en": "Journal of Techniques",
+   "uni": "الجامعة التقنية الوسطى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/284",
+   "n": 23
+  },
+  {
+   "id": "j567",
+   "ar": "مجلة جامعة العين العراقية للعلوم الانسانية والاجتماعية",
+   "en": "AUIQ Humanities and Social Sciences",
+   "uni": "جامعة العين العراقية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/567",
+   "n": 28
+  },
+  {
+   "id": "j537",
+   "ar": "المجلة العراقية لعلم البيانات",
+   "en": "Iraqi Journal of Data Science",
+   "uni": "الجامعة التقنية الوسطى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/537",
+   "n": 26
+  },
+  {
+   "id": "j219",
+   "ar": "مجلة ننار للعلوم الإنسانية والاجتماعية",
+   "en": "Nanar Journal for Humanities and Social Sciences",
+   "uni": "كلية الحلة الجامعة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/219",
+   "n": 24
+  },
+  {
+   "id": "j546",
+   "ar": "المجلة التقنية للعلوم الادارية",
+   "en": "Technical Journal of Management Sciences",
+   "uni": "الجامعة التقنية الوسطى",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/546",
+   "n": 25
+  },
+  {
+   "id": "j86",
+   "ar": "مجلة نبينا",
+   "en": "NABIYUNA JOURNAL",
+   "uni": "العتبة العباسية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/86",
+   "n": 12
+  },
+  {
+   "id": "j515",
+   "ar": "مجلة تأثير المواد النانوية",
+   "en": "Journal of Nano Materials Impact",
+   "uni": "الجامعة المستنصرية",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/515",
+   "n": 20
+  },
+  {
+   "id": "j372",
+   "ar": "المبين",
+   "en": "AL-MUBEEN",
+   "uni": "العتبة الحسينية المقدسة",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/372",
+   "n": 21
+  },
+  {
+   "id": "j265",
+   "ar": "مجلة كربلاء الدولية للعلوم الصرفة",
+   "en": "Pure Sciences International Journal of Kerbala",
+   "uni": "جامعة كربلاء",
+   "site": "https://iasj.mohesr.gov.iq/journals/journal/view/265",
+   "n": 19
+  }
+ ]
+}

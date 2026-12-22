@@ -27,7 +27,7 @@
 <main class="band">
   <section id="list">
     <details id="filters" open><summary>تصفية النتائج</summary><div class="filters">
-      <label>الجامعة<select id="u"></select></label>
+      <label>المؤسسة<select id="u"></select></label>
       <label>المجلة<select id="j"></select></label>
       <label>من سنة<select id="from"></select></label>
       <label>إلى سنة<select id="to"></select></label>
@@ -38,17 +38,15 @@
     <ol id="results"></ol>
     <button id="more" class="ghost" hidden>عرض المزيد</button>
   </section>
-  <article id="paper" hidden></article>
   <section id="aboutbox" hidden>
     <h2>عن الفهرس</h2>
-    <p>يجمع هذا الفهرس العناوين وأسماء الباحثين وبيانات النشر من مواقع المجلات العراقية نفسها، ويحيلك إلى صفحة البحث في موقع المجلة. لا نستضيف ملفات البحوث ولا نعرض ملخصاتها، وحقوقها تبقى لأصحابها.</p>
-    <p>هذه نسخة تجريبية تشمل المجلات أدناه فقط. تُنقل البيانات كما نشرتها المجلات، فقد يظهر فيها خطأ في اسم أو سنة.</p>
+    <p>يجمع هذا الفهرس العناوين وأسماء الباحثين وبيانات النشر من مواقع المجلات العراقية ومن سجل Crossref، ويحيلك إلى صفحة البحث في موقع المجلة. لا نستضيف ملفات البحوث ولا نعرض ملخصاتها، وحقوقها تبقى لأصحابها.</p>
+    <p>هذه نسخة تجريبية تشمل المجلات أدناه فقط. قائمة المجلات مأخوذة من موقع المجلات الأكاديمية العلمية العراقية (IASJ)، ولا تربطنا به علاقة رسمية. تُنقل البيانات كما نشرتها المجلات، فقد يظهر فيها خطأ في اسم أو سنة.</p>
     <p id="contact" hidden>لطلب تصحيح أو حذف: <a></a></p>
-    <h3>المجلات المشمولة</h3><ul id="journals"></ul>
+    <h3>المجلات المشمولة</h3><div id="journals"></div>
     <p id="updated"></p>
   </section>
 </main>
 <noscript>يحتاج الفهرس إلى تفعيل JavaScript.</noscript>
-<script src="data/journals.js"></script>
-<script src="app.js"></script>
+<script type="module" src="app.js"></script>
 </body></html>

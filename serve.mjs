@@ -1,6 +1,6 @@
 // خادم محلي للتجربة: node serve.mjs
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
-const root = path.join(import.meta.dirname, process.argv[2] ?? 'public'), types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
+const root = path.join(import.meta.dirname, process.argv[2] ?? 'dist'), types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
 http.createServer((q, s) => {
   const f = path.join(root, decodeURIComponent(new URL(q.url, 'http://x').pathname).replace(/\/$/, '/index.html'));
   if (!f.startsWith(root) || !fs.existsSync(f) || !fs.statSync(f).isFile()) return s.writeHead(404).end();

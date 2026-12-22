@@ -15,7 +15,7 @@ summary{cursor:pointer;font-weight:500;padding-block:10px}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.filters label{font-size:14px;color:var(--soft)}.filters select{display:block;width:100%;margin-top:4px}
 #chips{margin-top:12px}#chips button,.ghost{background:none;color:var(--link);border-color:currentColor}
 #count{font-size:18px;margin:22px 0 4px}
-ol,#journals{list-style:none;margin:0;padding:0}ol li,#journals li{padding-block:18px;border-bottom:1px solid var(--line)}
+ol,#journals ul{list-style:none;margin:0;padding:0}ol li,#journals li{padding-block:14px;border-bottom:1px solid var(--line)}
 li h3{margin:0;font-size:19px;line-height:1.55;font-weight:500}a{color:var(--link)}li h3 a{text-decoration:none}li h3 a:hover{text-decoration:underline}
 .by,.where{margin:4px 0 0;font-size:15px;color:var(--soft);overflow-wrap:anywhere}mark{background:var(--mark);color:inherit;border-radius:2px}
 #more{margin-top:20px}
