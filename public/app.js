@@ -9,7 +9,7 @@ const opt = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
 let M, J, Y, hits = [], shown = PAGE, run = 0;
 
 const cache = new Map();
-function get(f) { if (!cache.has(f)) cache.set(f, fetch('data/' + f + '.json?v=' + (M?.updated ?? '') + (M?.total ?? '')).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); }).catch(e => { cache.delete(f); throw e; })); return cache.get(f); }
+function get(f) { if (!cache.has(f)) cache.set(f, fetch('data/' + f + '.json?v=' + M.v).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); }).catch(e => { cache.delete(f); throw e; })); return cache.get(f); }
 const unpack = s => { if (!s) return []; let p = 0; return s.split(',').map(x => p += parseInt(x, 36)); };
 // آخر ملف تبدأ كلماته قبل k أو عندها
 const at = (list, k) => { let lo = 0, hi = list.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (list[m] <= k) lo = m; else hi = m - 1; } return lo; };
