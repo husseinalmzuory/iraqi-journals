@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الصفحة غير موجودة</title>
+<script>
+// روابط البحوث المنشورة سابقاً (p/المجلة/البحث.html) تنتقل إلى صفحة التفاصيل الواحدة
+var m = location.pathname.match(/\/p\/([\w-]+)\/([\w-]+)\.html$/); if (m && !/^year-\d+$/.test(m[2])) location.replace('%BASE%/paper.html?p=' + m[1] + '/' + m[2]);
+</script>
+<link rel="stylesheet" href="%BASE%/style.css">
+</head>
+<body>
+<header class="band"><nav><a class="brand" href="%BASE%/">فهرس المجلات العراقية</a><a href="%BASE%/">بحث</a></nav></header>
+<main class="band"><h1>الصفحة غير موجودة</h1><p><a href="%BASE%/">ابحث في الفهرس</a></p></main>
+</body></html>

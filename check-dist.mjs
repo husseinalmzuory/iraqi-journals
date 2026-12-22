@@ -1,0 +1,9 @@
+// يتأكد أن كل نتيجة بحث وكل رابط منشور سابقاً له تفاصيل في dist:  node check-dist.mjs [sitemap قديم...]
+import fs from 'node:fs'; import { bucket } from './public/norm.js';
+const M = JSON.parse(fs.readFileSync('dist/data/meta.json')), J = []; M.runs.forEach(([, j, n]) => { for (let i = 0; i < n; i++) J.push(j); });
+const N = new Map(M.journals.map(j => [j[0], j[4]])), D = new Map(M.journals.map(j => [j[0], new Map(fs.readdirSync(`dist/data/p/${j[0]}`).map(f => [parseInt(f), new Map(JSON.parse(fs.readFileSync(`dist/data/p/${j[0]}/${f}`)).map(d => [d[9], d]))]))]));
+const find = (j, s) => D.get(j)?.get(bucket(s, N.get(j)))?.get(s); let rows = 0, miss = 0, bad = 0, max = 0;
+for (let c = 0; c * M.chunk < M.total; c++) JSON.parse(fs.readFileSync(`dist/data/d/${c}.json`)).forEach((r, k) => { rows++; const d = find(M.journals[J[c * M.chunk + k]][0], r[2]); if (!d) miss++; else if ((d[0] || d[1]) !== r[0]) bad++; });
+for (const m of D.values()) for (const b of m.values()) max = Math.max(max, b.size); console.log('rows', rows, 'missing', miss, 'mismatched', bad, 'largest file', max);
+for (const f of process.argv.slice(2)) { const l = [...fs.readFileSync(f, 'utf8').matchAll(/\/p\/([\w-]+)\/([\w-]+)\.html</g)].filter(m => !/^year-/.test(m[2])), lost = l.filter(m => !find(m[1], m[2])); console.log(f.split(/[\\/]/).pop(), l.length, 'lost', lost.length, lost.slice(0, 5).map(m => m[1] + '/' + m[2]).join(' ')); }
+if (miss || bad) process.exit(1);

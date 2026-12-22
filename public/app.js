@@ -44,7 +44,7 @@ async function draw(me) {
   const T = tokens(state().get('q') ?? ''), ids = hits.slice(0, shown), rows = await Promise.all(ids.map(async i => (await get('d/' + Math.floor(i / M.chunk)))[i % M.chunk])); if (me !== run) return;
   $('count').textContent = hits.length ? `عدد النتائج: ${num(hits.length)}` : 'لا توجد نتائج. جرّب كلمات أقل أو أزل بعض عوامل التصفية.';
   $('results').innerHTML = rows.map(([t, a, slug], k) => { const j = M.journals[J[ids[k]]];
-    return `<li dir="${AR.test(t) ? 'rtl' : 'ltr'}"><h3><a href="p/${esc(j[0])}/${esc(slug)}.html">${hi(t, T)}</a></h3><p class="by"><bdi>${a ? hi(a, T) : 'الباحث غير مذكور'}</bdi></p><p class="where"><bdi>${esc([j[1], j[3], Y[ids[k]] || 'السنة غير مذكورة'].join('، '))}</bdi></p></li>`; }).join('');
+    return `<li dir="${AR.test(t) ? 'rtl' : 'ltr'}"><h3><a href="paper.html?p=${esc(j[0])}/${esc(slug)}">${hi(t, T)}</a></h3><p class="by"><bdi>${a ? hi(a, T) : 'الباحث غير مذكور'}</bdi></p><p class="where"><bdi>${esc([j[1], j[3], Y[ids[k]] || 'السنة غير مذكورة'].join('، '))}</bdi></p></li>`; }).join('');
   $('more').hidden = hits.length <= shown; $('list').removeAttribute('aria-busy');
 }
 function fillJournals(u) { const by = Map.groupBy ? Map.groupBy(M.journals.filter(j => !u || j[3] === u), j => j[3]) : new Map([['المجلات', M.journals.filter(j => !u || j[3] === u)]]);
@@ -53,7 +53,7 @@ const fail = () => { $('count').textContent = 'تعذّر تحميل النتا�
 async function route() {
   const s = state(), about = location.hash === '#about', id = s.get('id'), me = ++run;
   // روابط النسخة الأولى
-  if (id) { const [j, ...k] = id.split('/'); if (M.journals.some(x => x[0] === j)) location.replace(`p/${j}/${k.join('/').replace(/[^\w]+/g, '-').toLowerCase()}.html`); return; }
+  if (id) { const [j, ...k] = id.split('/'); if (M.journals.some(x => x[0] === j)) location.replace(`paper.html?p=${j}/${k.join('/').replace(/[^\w]+/g, '-').toLowerCase()}`); return; }
   $('list').hidden = about; $('aboutbox').hidden = !about; if (about) return $('aboutbox').scrollIntoView();
   fillJournals(s.get('u')); $('q').value = s.get('q') ?? ''; for (const k of ['u', 'j', 'from', 'to', 's']) $(k).value = s.get(k) ?? '';
   const au = s.get('au'); $('chips').innerHTML = au ? `<button id="clearau">الباحث: ${esc(au)} (إزالة)</button>` : ''; if (au) $('clearau').onclick = () => set({ au: '' });

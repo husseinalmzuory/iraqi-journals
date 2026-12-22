@@ -1,7 +1,7 @@
 // ينظّف البيانات الخام ويكتب papers/*.json   —   node build.mjs [--crossref-only]
 import fs from 'node:fs'; import path from 'node:path';
 import { journals } from './journals.mjs';
-import { NOW, AR, clean, all, name, split, uniq, NOTPAPER, fixYears } from './clean.mjs';
+import { NOW, AR, clean, all, name, split, uniq, NOTPAPER, fixYears } from './clean.mjs'; import { norm } from './public/norm.js';
 const here = import.meta.dirname, out = path.join(here, 'papers');
 fs.mkdirSync(out, { recursive: true });
 // موقع IASJ انتقل إلى عنوان جديد، والعناوين القديمة لا تعمل
@@ -62,5 +62,22 @@ for (const j of cat) {
   save(j.id, rows); meta.push({ id: j.id, ar: j.ar, en: j.en, uni: j.uni, site: j.site, n: rows.length }); grand += rows.length;
 }
 console.log('crossref', JSON.stringify(st));
+// مجلات catalog-iasj.json من صفحات الأعداد في IASJ. الرابط إلى العدد، ورقم البحث بعد # يميز البحوث
+// بعض بحوث هذه المجلات موجودة أصلاً ضمن مجلة سابقة: نفس العنوان والسنة
+const had = new Map(); for (const m of meta) for (const r of JSON.parse(fs.readFileSync(path.join(out, m.id + '.json')))) for (const t of [r[0], r[1]].map(norm)) if (t.length > 25) had.set(t, r[4]);
+const idir = path.join(here, 'data', 'iasj'), si = { raw: 0, elsewhere: 0, dup: 0, bad: 0, missing: 0 };
+for (const j of JSON.parse(fs.readFileSync(path.join(here, 'catalog-iasj.json')))) {
+  const f = path.join(idir, j.id + '.json'); if (!fs.existsSync(f)) { si.missing++; continue; }
+  const seen = new Set(), rows = [];
+  for (const s of JSON.parse(fs.readFileSync(f))) for (const [k, t1, a1, t2, a2] of s.a) { si.raw++;
+    const ts = [t2, t1].map(clean), ta = ts.find(t => AR.test(t)) ?? '', te = ts.find(t => t && !AR.test(t)) ?? '', t = ta || te;
+    if (!k || !t || NOTPAPER.test(t) || !/\p{L}{3}/u.test(t) || /\?{4}/.test(t)) { si.bad++; continue; }
+    const cs = uniq([a2, a1].filter((x, i, l) => l.indexOf(x) === i).flatMap(x => x.split(/\s*[,،]\s*/)).map(clean).filter(Boolean).flatMap(split).map(name)), y = +s.y;
+    const r = [ta, te, cs.filter(c => AR.test(c)), cs.filter(c => !AR.test(c)), y >= 1950 && y <= NOW ? y : 0, clean(s.v), clean(s.n), `https://iasj.mohesr.gov.iq/journals/journal/issue/${s.id}#${k}`, ''], key = t + '|' + y + '|' + cs.join();
+    if (seen.has(key)) { si.dup++; continue; } if ([ta, te].some(t => { const h = had.get(norm(t)); return h && Math.abs(h - y) <= 1; })) { si.elsewhere++; continue; } seen.add(key); rows.push(r); }
+  if (!rows.length) continue; rows.sort((a, b) => b[4] - a[4]);
+  save(j.id, rows); meta.push({ id: j.id, ar: j.ar, en: j.en, uni: j.uni, site: j.site, n: rows.length }); grand += rows.length;
+}
+console.log('iasj', JSON.stringify(si));
 fs.writeFileSync(path.join(here, 'papers', 'journals.json'), JSON.stringify({ updated: new Date().toISOString().slice(0, 10), journals: meta }, null, 1));
 console.log('years fixed', fixed); console.log('TOTAL', grand, 'journals', meta.length);
