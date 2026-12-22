@@ -7,3 +7,8 @@ export const stem = w => w.replace(/^(?:وال|بال|كال|فال|لل|ال)(?
 export const tokens = s => norm(s).split(' ').map(stem).filter(w => w.length > 1 && !STOP.has(w));
 // رقم ملف التفاصيل الذي يحوي البحث (نحو 60 بحثاً في الملف)
 export const bucket = (slug, n) => { let h = 7; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % Math.ceil(n / 60); };
+// علامة المجلة: أول حرف من الكلمة المميزة في اسمها، ولون ثابت لكل مؤسسة. ليست شعاراً رسمياً
+const GENERIC = new Set('مجله المجله كليه الكليه جامعه الجامعه العراقيه journal of the college university iraqi al'.split(' '));
+export const letter = name => { const w = norm(name).split(' '), i = Math.max(0, w.findIndex(x => !GENERIC.has(x))); let k = stem(w[i]); if (k === w[i] && w[i - 1]?.startsWith('ال')) k = k.replace(/^ل(?=.{3})/, ''); return k[0].toUpperCase(); };
+export const mark = (name, uni) => { let h = 2166136261; for (const c of norm(uni)) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; h = (h ^ h >>> 15) >>> 0; const l = letter(name);
+  return `<span class="mk" aria-hidden="true" style="--h:${h % 36 * 10};--l:${[.38, .46, .54][(h >>> 9) % 3]}">${l}${/[\u0600-\u06ff]/.test(l) ? '\u200d' : ''}</span>`; };

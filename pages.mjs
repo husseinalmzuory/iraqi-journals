@@ -1,7 +1,7 @@
 // ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها + خريطة الموقع
 // BASE_URL=https://user.github.io/repo node pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
-import { norm, tokens, bucket } from './public/norm.js';
+import { norm, tokens, bucket, mark as badge } from './public/norm.js';
 const here = import.meta.dirname, dist = path.join(here, 'dist'), src = path.join(here, 'papers');
 const base = (process.env.BASE_URL || 'http://localhost:4173').replace(/\/+$/, ''), CHUNK = 100, SHARD = 120000, SITE = 'فهرس المجلات العراقية';
 fs.rmSync(dist, { recursive: true, force: true }); fs.cpSync(path.join(here, 'public'), dist, { recursive: true });
@@ -53,10 +53,10 @@ for (const [ji, years] of by) { const j = journals[ji]; fs.mkdirSync(path.join(d
   for (const [y, list] of years) { const rel = `p/${j.id}/year-${label(y) === y ? y : 0}.html`;
     write(rel, shell(`${j.ar}، ${label(y)}`, `بحوث ${j.ar}، ${j.uni}، ${label(y)}`, '/' + rel, `<h1>${esc(j.ar)}، ${label(y)}</h1><p><a href="./">كل السنوات</a></p><ol>${list.map(d => `<li><a href="${up}paper.html?p=${j.id}/${d.slug}" dir="auto">${esc(d.ta || d.te)}</a></li>`).join('')}</ol>`)); }
   const ys = [...years.keys()].sort((a, b) => b - a);
-  write(`p/${j.id}/index.html`, shell(j.ar, `بحوث ${j.ar}، ${j.uni}`, `/p/${j.id}/`, `<h1>${esc(j.ar)}</h1><p>${esc(j.uni)}. <a href="${esc(j.site)}">${/iasj\./.test(j.site) ? 'صفحة المجلة في IASJ' : 'الموقع الرسمي'}</a></p><p><a href="${up}#j=${j.id}">ابحث داخل هذه المجلة</a></p><ol>${ys.map(y => `<li><a href="year-${y}.html">${label(y)}</a> (${years.get(y).length} بحث)</li>`).join('')}</ol>`)); }
+  write(`p/${j.id}/index.html`, shell(j.ar, `بحوث ${j.ar}، ${j.uni}`, `/p/${j.id}/`, `${badge(j.ar, j.uni)}<h1>${esc(j.ar)}</h1><p>${esc(j.uni)}. <a href="${esc(j.site)}">${/iasj\./.test(j.site) ? 'صفحة المجلة في IASJ' : 'الموقع الرسمي'}</a></p><p><a href="${up}#j=${j.id}">ابحث داخل هذه المجلة</a></p><ol>${ys.map(y => `<li><a href="year-${y}.html">${label(y)}</a> (${years.get(y).length} بحث)</li>`).join('')}</ol>`)); }
 const ix = path.join(dist, 'index.html'), h = fs.readFileSync(ix, 'utf8'), mark = '<div id="journals"></div>'; if (!h.includes(mark)) throw new Error('journals list not found');
 const unis = Map.groupBy(journals, j => j.uni);
-fs.writeFileSync(ix, h.replace(mark, () => `<div id="journals">${[...unis].sort((a, b) => b[1].length - a[1].length).map(([u, l]) => `<details><summary>${esc(u)} (${l.length})</summary><ul>${l.map(j => `<li><a href="p/${j.id}/">${esc(j.ar)}</a> (${j.n})</li>`).join('')}</ul></details>`).join('')}</div>`).replace('</head>', () => `<link rel="canonical" href="${base}/"></head>`));
+fs.writeFileSync(ix, h.replace(mark, () => `<div id="journals">${[...unis].sort((a, b) => b[1].length - a[1].length).map(([u, l]) => `<details><summary>${esc(u)} (${l.length})</summary><ul>${l.map(j => `<li>${badge(j.ar, j.uni)}<a href="p/${j.id}/">${esc(j.ar)}</a> (${j.n})</li>`).join('')}</ul></details>`).join('')}</div>`).replace('</head>', () => `<link rel="canonical" href="${base}/"></head>`));
 const maps = []; for (let i = 0; i < urls.length; i += 40000) { const f = `sitemap-${maps.length + 1}.xml`; out(f, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.slice(i, i + 40000).map(u => `<url><loc>${esc(base + u)}</loc></url>`).join('\n')}</urlset>`); maps.push(f); }
 out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${maps.map(f => `<sitemap><loc>${base}/${f}</loc></sitemap>`).join('')}</sitemapindex>`);
 out('.nojekyll', ''); console.log('links', urls.length, '| base', base);
