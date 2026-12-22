@@ -1,5 +1,5 @@
 import { norm, normCh, tokens } from './norm.js';
-const CONTACT = ''; // ضع هنا بريد طلبات التصحيح والحذف ليظهر في صفحة "عن الفهرس"
+const CONTACT = 'men88women@gmail.com'; // بريد طلبات التصحيح والحذف، يظهر في صفحة "عن الفهرس"
 const $ = id => document.getElementById(id), PAGE = 25, AR = /[\u0600-\u06ff]/;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const num = n => n.toLocaleString('en-US');
