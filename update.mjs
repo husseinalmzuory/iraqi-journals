@@ -6,7 +6,7 @@ import { load, save, crossrefRow, oaiRow, iasjRow, iasjKey } from './rows.mjs'; 
 const here = import.meta.dirname, rd = f => JSON.parse(fs.readFileSync(path.join(here, f))), only = process.argv.slice(2), want = s => !only.length || only.includes(s);
 const S = rd('update-state.json'), J = rd('papers/journals.json'), cat = rd('catalog.json'), ci = rd('catalog-iasj.json'), DAY = 864e5, day = t => new Date(t).toISOString().slice(0, 10), today = day(Date.now());
 const LIMIT = 6000, sleep = ms => new Promise(r => setTimeout(r, ms)), P = new Map(J.journals.map(j => [j.id, load(j.id)])), before = new Map([...P].map(([k, l]) => [k, l.length])), touched = new Set(), report = [];
-const viaCrossref = { jeh: '2710-124X' }, art = u => u.match(/\/article\/view\/(\d+)/)?.[1] ?? u; // خادم هذه المجلة يرفض السحب، فتُحدّث من Crossref
+const viaCrossref = { jeh: '2710-124X', mjh: '2958-0722', 'ijas-k': '2958-6941', kja: '1994-8999', wjfh: '2790-346X', ijser: '2710-2165', jubpas: '2312-8135' }, art = u => u.match(/\/article\/view\/(\d+)/)?.[1] ?? u; // خوادم هذه المجلات ترفض الاتصال من GitHub، فتُحدّث من Crossref
 const since = d => day(Date.parse(d) - 3 * DAY); // تداخل 3 أيام
 const add = (id, rows) => { if (!rows.length) return; if (!P.has(id)) P.set(id, []); P.get(id).push(...rows); touched.add(id); };
 const say = (src, ok, n, note = '') => { report.push({ src, ok, n, note }); console.log(ok ? 'ok  ' : 'FAIL', src, 'new', n, note); };
@@ -23,10 +23,10 @@ async function oai() { await Promise.all(own.filter(j => !viaCrossref[j.id]).map
 } catch (e) { say('oai ' + j.id, false, 0, e.cause?.code ?? e.message); } })); }
 
 async function crossref() { let n = 0; try {
-  const cx = [...cat, ...Object.entries(viaCrossref).map(([id, i]) => ({ ...own.find(j => j.id === id), issn: [i] }))], arts = new Set(Object.keys(viaCrossref).flatMap(id => P.get(id)).map(r => art(r[7]))), by = new Map(cx.flatMap(j => j.issn.map(i => [i, j]))), have = new Set(cx.flatMap(j => P.get(j.id) ?? []).map(r => r[8].toLowerCase())), keys = new Map(), key = r => r[0] + '|' + r[1] + '|' + r[4] + '|' + r[2].join() + r[3].join(), N = new Map();
+  const cx = [...cat, ...Object.entries(viaCrossref).map(([id, i]) => ({ ...own.find(j => j.id === id), issn: [i] }))], arts = new Set(Object.keys(viaCrossref).flatMap(id => P.get(id).map(r => id + '|' + art(r[7])))), by = new Map(cx.flatMap(j => j.issn.map(i => [i, j]))), have = new Set(cx.flatMap(j => P.get(j.id) ?? []).map(r => r[8].toLowerCase())), keys = new Map(), key = r => r[0] + '|' + r[1] + '|' + r[4] + '|' + r[2].join() + r[3].join(), N = new Map();
   for (let i = 0; i < cx.length; i += 20) for (let c = '*'; ;) {
     let m; for (let k = 0; ; k++) try { const r = await fetch(`https://api.crossref.org/works?rows=500&cursor=${encodeURIComponent(c)}&select=DOI,title,original-title,author,issued,volume,issue,resource,ISSN&filter=type:journal-article,from-created-date:${since(S.crossref)},${cx.slice(i, i + 20).flatMap(j => j.issn).map(x => 'issn:' + x).join(',')}`, { signal: AbortSignal.timeout(60000) }); if (!r.ok) throw new Error('HTTP ' + r.status); m = (await r.json()).message; break; } catch (e) { if (k >= 5) throw e; await sleep(4000 * (k + 1)); }
-    for (const w of m.items) { const d = w.DOI.toLowerCase(), j = (w.ISSN ?? []).map(x => by.get(x)).find(Boolean); if (!j || have.has(d)) continue; have.add(d); const r = crossrefRow(w, j); if (!r || viaCrossref[j.id] && arts.has(art(r[7]))) continue;
+    for (const w of m.items) { const d = w.DOI.toLowerCase(), j = (w.ISSN ?? []).map(x => by.get(x)).find(Boolean); if (!j || have.has(d)) continue; have.add(d); const r = crossrefRow(w, j); if (!r || viaCrossref[j.id] && arts.has(j.id + '|' + art(r[7]))) continue;
       if (!keys.has(j.id)) keys.set(j.id, new Set((P.get(j.id) ?? []).map(key))); if (keys.get(j.id).has(key(r))) continue; keys.get(j.id).add(key(r)); if (!N.has(j.id)) N.set(j.id, []); N.get(j.id).push(r); n++; }
     if (m.items.length < 500) break; c = m['next-cursor']; await sleep(300); }
   for (const [id, rows] of N) { add(id, rows); fixYears(P.get(id)); }
