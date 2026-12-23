@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "journals": [
   {
    "id": "bsj",
@@ -103,7 +103,7 @@
    "en": "journal of the college of basic education",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
-   "n": 6716
+   "n": 6726
   },
   {
    "id": "j451",
@@ -351,7 +351,7 @@
    "en": "Al-Bahith Journal",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
-   "n": 1137
+   "n": 1138
   },
   {
    "id": "j406",
@@ -543,7 +543,7 @@
    "en": "Iraqi Journal for Electrical And Electronic Engineering",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/168",
-   "n": 723
+   "n": 748
   },
   {
    "id": "j417",
@@ -815,7 +815,7 @@
    "en": "Journal Of Wassit For Science & Medicine",
    "uni": "جامعة واسط",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/470",
-   "n": 555
+   "n": 556
   },
   {
    "id": "j32",
@@ -1191,7 +1191,7 @@
    "en": "Iraqi Journal of Civil Engineering",
    "uni": "جامعة الانبار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/481",
-   "n": 312
+   "n": 325
   },
   {
    "id": "j384",
