@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "journals": [
   {
    "id": "bsj",
@@ -47,7 +47,7 @@
    "en": "Journal of University of Babylon for Pure and Applied Sciences",
    "uni": "جامعة بابل",
    "site": "https://www.journalofbabylon.com/index.php/JUBPAS",
-   "n": 1338
+   "n": 1339
   },
   {
    "id": "wjfh",
@@ -103,7 +103,7 @@
    "en": "journal of the college of basic education",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
-   "n": 6726
+   "n": 6728
   },
   {
    "id": "j451",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1336
+   "n": 1376
   },
   {
    "id": "j35",
@@ -303,7 +303,7 @@
    "en": "Journal of university of Anbar for Pure science",
    "uni": "جامعة الانبار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/418",
-   "n": 1278
+   "n": 1313
   },
   {
    "id": "j318",
@@ -495,7 +495,7 @@
    "en": "Zanco Journal of Medical Sciences",
    "uni": "جامعة هولير الطبية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/215",
-   "n": 842
+   "n": 862
   },
   {
    "id": "j309",
@@ -735,7 +735,7 @@
    "en": "Thi-Qar University Journal for Agricultural Researches",
    "uni": "جامعة ذي قار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/388",
-   "n": 634
+   "n": 641
   },
   {
    "id": "j88",
@@ -975,7 +975,7 @@
    "en": "Journal of Business Economics for Applied Research",
    "uni": "جامعة الفلوجة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/423",
-   "n": 425
+   "n": 441
   },
   {
    "id": "j125",
@@ -1215,7 +1215,7 @@
    "en": "Anbar Journal of Engineering Sciences",
    "uni": "جامعة الانبار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/484",
-   "n": 291
+   "n": 309
   },
   {
    "id": "j322",
