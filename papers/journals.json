@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "journals": [
   {
    "id": "bsj",
@@ -103,7 +103,7 @@
    "en": "journal of the college of basic education",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
-   "n": 6728
+   "n": 6730
   },
   {
    "id": "j451",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1376
+   "n": 1391
   },
   {
    "id": "j35",
@@ -351,7 +351,7 @@
    "en": "Al-Bahith Journal",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
-   "n": 1138
+   "n": 1139
   },
   {
    "id": "j406",
@@ -399,7 +399,7 @@
    "en": "Basrah Journal of Veterinary Research",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/175",
-   "n": 1022
+   "n": 1044
   },
   {
    "id": "j416",
@@ -719,7 +719,7 @@
    "en": "Thi-Qar journal for human science",
    "uni": "جامعة ذي قار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/392",
-   "n": 646
+   "n": 648
   },
   {
    "id": "j340",
@@ -775,7 +775,7 @@
    "en": "Diyala Journal of Medicine",
    "uni": "جامعة ديالى",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/205",
-   "n": 503
+   "n": 512
   },
   {
    "id": "j60",
@@ -1063,7 +1063,7 @@
    "en": "Iraqi Journal for Computers and Informatics",
    "uni": "جامعة تكنولوجيا المعلومات والاتصالات",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/427",
-   "n": 357
+   "n": 359
   },
   {
    "id": "j89",
@@ -1455,7 +1455,7 @@
    "en": "Al-Farabi Journal of Engineering Sciences",
    "uni": "كلية الفارابي الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/97",
-   "n": 203
+   "n": 204
   },
   {
    "id": "j325",
@@ -1671,7 +1671,7 @@
    "en": "Research and Islamic Studies Journal",
    "uni": "ديوان الوقف السني",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/369",
-   "n": 158
+   "n": 192
   },
   {
    "id": "j426",
@@ -1967,7 +1967,7 @@
    "en": "Journal of Prospective Researches",
    "uni": "كلية الحدباء الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/99",
-   "n": 93
+   "n": 110
   },
   {
    "id": "j75",
@@ -1991,7 +1991,7 @@
    "en": "Mesopotamian Journal of Computer Science",
    "uni": "جامعة الامام جعفر الصادق",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/565",
-   "n": 87
+   "n": 91
   },
   {
    "id": "j533",
