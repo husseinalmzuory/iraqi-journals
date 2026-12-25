@@ -1,0 +1,26 @@
+# ملف يومي بالتجارب المعلنة في تطبيق «قبول». مستقل عن الموقع، ولا يحفظ أي نسخة سابقة: تجربة حذفها صاحبها تختفي من الملف التالي
+name: ملف التجارب
+on:
+  schedule:
+    - cron: '7 0 * * *' # كل يوم 3:07 فجراً بتوقيت بغداد
+  workflow_dispatch:
+permissions:
+  contents: write # لاستبدال الملف في الإصدار
+concurrency:
+  group: experiences
+  cancel-in-progress: false
+jobs:
+  file:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node experiences/snapshot.mjs experiences.json.gz
+      - run: |
+          gh release view experiences > /dev/null 2>&1 || gh release create experiences --latest=false --title "تجارب قبول" --notes "التجارب المعلنة في تطبيق قبول، يُستبدل الملف كل يوم"
+          gh release upload experiences experiences.json.gz --clobber
