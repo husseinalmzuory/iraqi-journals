@@ -9,3 +9,5 @@ for (const f of process.argv.slice(2)) { const l = [...fs.readFileSync(f, 'utf8'
 const ord = new Set(); let ordered = 0; for (let i = 0; i * M.order < M.total; i++) for (const x of JSON.parse(fs.readFileSync(`dist/data/o/${i}.json`)).match(/.{4}/g)) { ordered++; ord.add(parseInt(x, 36)); }
 const whole = ordered === M.total && ord.size === M.total && [...ord].every(i => i < M.total); console.log('alphabetical', ordered, whole ? 'complete' : 'BROKEN');
 if (miss || bad || !whole) process.exit(1);
+const cov = JSON.parse(fs.readFileSync('dist/covers/index.json')).covers, gone = Object.entries(cov).filter(([, f]) => !/^https:/.test(f) && !fs.existsSync('dist/covers/' + f.split('?')[0])); console.log('covers', Object.keys(cov).length, 'missing files', gone.length);
+if (gone.length) process.exit(1);
