@@ -1,7 +1,7 @@
 // ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها + خريطة الموقع
 // BASE_URL=https://user.github.io/repo node pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
-import { norm, tokens, bucket, mark as badge } from './public/norm.js';
+import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js';
 const here = import.meta.dirname, dist = path.join(here, 'dist'), src = path.join(here, 'papers');
 const base = (process.env.BASE_URL || 'http://localhost:4173').replace(/\/+$/, ''), CHUNK = 100, SHARD = 120000, SITE = 'فهرس المجلات العراقية';
 fs.rmSync(dist, { recursive: true, force: true }); fs.cpSync(path.join(here, 'public'), dist, { recursive: true });
@@ -29,6 +29,10 @@ docs.sort((a, b) => (b.y || 0) - (a.y || 0) || a.ji - b.ji);
 const runs = []; for (const d of docs) { const r = runs.at(-1); if (r && r[0] === d.y && r[1] === d.ji) r[2]++; else runs.push([d.y, d.ji, 1]); }
 const shown = d => d.ta && d.aa.length || !d.ae.length ? d.aa : d.ae;
 for (let i = 0; i < docs.length; i += CHUNK) out(`data/d/${i / CHUNK}.json`, json(docs.slice(i, i + CHUNK).map(d => [d.ta || d.te, shown(d).join(d.aa.length && shown(d) === d.aa ? '، ' : ', '), d.slug])));
+// الترتيب الأبجدي للعناوين: العربية ثم الإنكليزية. كل رقم بحث في 4 خانات (أساس 36)، و20000 رقم في الملف
+const ORDER = 20000, abc = docs.map((d, i) => [titleKey(d.ta || d.te), i]).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]);
+fs.mkdirSync(path.join(dist, 'data', 'o'), { recursive: true });
+for (let i = 0; i < abc.length; i += ORDER) out(`data/o/${i / ORDER}.json`, json(abc.slice(i, i + ORDER).map(x => x[1].toString(36).padStart(4, '0')).join('')));
 
 // 2) الفهرس: كلمة ← أرقام البحوث (فروق بالأساس 36)، مجزأ إلى ملفات مرتبة أبجدياً
 const T = new Map(), N = new Map(), put = (m, k, f, id) => { let e = m.get(k); if (!e) m.set(k, e = [[], []]); if (e[f].at(-1) !== id) e[f].push(id); };
@@ -41,7 +45,7 @@ function shards(m, dir) { const first = []; let buf = [], size = 0; const flush 
 for (const [ji, l] of Map.groupBy(docs, d => d.ji)) { const j = journals[ji], B = new Map(); if (j.n !== l.length) throw new Error('count ' + j.id); for (const d of l) { const k = bucket(d.slug, j.n); if (!B.has(k)) B.set(k, []); B.get(k).push([d.ta, d.te, d.aa, d.ae, d.y, d.v, d.no, d.url === j.site ? '' : d.url, d.doi, d.slug]); }
   fs.mkdirSync(path.join(dist, 'data', 'p', j.id), { recursive: true }); for (const [k, x] of B) out(`data/p/${j.id}/${k}.json`, json(x)); }
 const idx = shards(T, 'i'), aut = shards(N, 'a');
-out('data/meta.json', json({ updated, v: dataHash.copy().digest('hex').slice(0, 10), chunk: CHUNK, total: docs.length, journals: journals.map(j => [j.id, j.ar, j.en, j.uni, j.n, j.site]), runs, idx, aut }));
+out('data/meta.json', json({ updated, v: dataHash.copy().digest('hex').slice(0, 10), chunk: CHUNK, order: ORDER, total: docs.length, journals: journals.map(j => [j.id, j.ar, j.en, j.uni, j.n, j.site]), runs, idx, aut }));
 console.log('papers', docs.length, 'journals', journals.length, 'words', T.size, 'in', idx.length, 'files; authors', N.size, 'in', aut.length, 'files');
 
 // 3) الصفحات الثابتة
