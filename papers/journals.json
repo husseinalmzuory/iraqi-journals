@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "journals": [
   {
    "id": "bsj",
@@ -103,7 +103,7 @@
    "en": "journal of the college of basic education",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
-   "n": 6730
+   "n": 6731
   },
   {
    "id": "j451",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1391
+   "n": 1395
   },
   {
    "id": "j35",
@@ -599,7 +599,7 @@
    "en": "Journal of Legal Sciences",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/61",
-   "n": 725
+   "n": 743
   },
   {
    "id": "j337",
@@ -815,7 +815,7 @@
    "en": "Journal Of Wassit For Science & Medicine",
    "uni": "جامعة واسط",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/470",
-   "n": 556
+   "n": 557
   },
   {
    "id": "j32",
@@ -983,7 +983,7 @@
    "en": "Al-Nahrain Journal for Engineering Sciences",
    "uni": "جامعة النهرين",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/125",
-   "n": 399
+   "n": 422
   },
   {
    "id": "j36",
@@ -1631,7 +1631,7 @@
    "en": "Khazayin of Economic and Administrative Sciences",
    "uni": "جامعة ديالى",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/201",
-   "n": 165
+   "n": 180
   },
   {
    "id": "j111",
@@ -1639,7 +1639,7 @@
    "en": "Muthanna Medical Journal",
    "uni": "جامعة المثنى",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/111",
-   "n": 155
+   "n": 244
   },
   {
    "id": "j528",
@@ -1943,7 +1943,7 @@
    "en": "NTU Journal of Renewable Energy",
    "uni": "الجامعة التقنية الشمالية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/343",
-   "n": 89
+   "n": 90
   },
   {
    "id": "j43",
@@ -2111,7 +2111,7 @@
    "en": "Mesopotamian Journal of Artificial Intelligence in Healthcare",
    "uni": "جامعة الامام جعفر الصادق",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/526",
-   "n": 76
+   "n": 77
   },
   {
    "id": "j411",
