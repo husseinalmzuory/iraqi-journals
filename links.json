@@ -533,5 +533,12 @@
 "j88|j.alalamain.edu.iq":{"n":622,"s":[200,200,200,200,200],"v":"ok"},
 "j220|jkceas.iku.edu.iq":{"n":89,"s":[200,200,200,200,200],"v":"ok"},
 "j217|damujss.com":{"n":84,"s":[200,200,200,200,200],"v":"ok"},
-"j124|anjs.edu.iq":{"n":426,"s":[200,200,200,200,"TimeoutError"],"v":"ok"}
+"j124|anjs.edu.iq":{"n":426,"s":[200,200,200,200,"TimeoutError"],"v":"ok"},
+"j907|journal.epu.edu.iq":{"n":0,"s":["no-host"],"v":"dead"},
+"j920|ojs.cihanrtv.com":{"n":0,"s":["no-host"],"v":"dead"},
+"j920|ue.edu.krd":{"n":0,"s":["no-host"],"v":"dead"},
+"j922|jzsb.univsul.edu.iq":{"n":0,"s":["no-host"],"v":"dead"},
+"j923|jzs.univsul.edu.iq":{"n":0,"s":["no-host"],"v":"dead"},
+"j928|juhd.uhd.edu.iq":{"n":0,"s":["no-host"],"v":"dead"},
+"j930|journal.raparinuni2024.org":{"n":0,"s":["no-host"],"v":"dead"}
 }

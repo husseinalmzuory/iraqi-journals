@@ -3904,6 +3904,286 @@
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/584",
    "n": 15
+  },
+  {
+   "id": "j902",
+   "ar": "مجلة العلوم لجامعة زاخو",
+   "en": "Science Journal of University of Zakho",
+   "uni": "جامعة زاخو",
+   "site": "https://sjuoz.uoz.edu.krd/index.php/sjuoz",
+   "n": 538
+  },
+  {
+   "id": "j903",
+   "ar": "مجلة العلوم الإنسانية لجامعة زاخو",
+   "en": "Humanities Journal of University of Zakho",
+   "uni": "جامعة زاخو",
+   "site": "https://hjuoz.uoz.edu.krd/index.php/hum",
+   "n": 1039
+  },
+  {
+   "id": "j904",
+   "ar": "المجلة الأكاديمية لجامعة نوروز",
+   "en": "Academic Journal of Nawroz University",
+   "uni": "جامعة نوروز",
+   "site": "https://portal.issn.org/resource/ISSN/2520-789X",
+   "n": 1025
+  },
+  {
+   "id": "j905",
+   "ar": "مجلة زانكو للتربية البدنية وعلوم الرياضة",
+   "en": "Zanco Journal of Physical Education and Sport Sciences",
+   "uni": "جامعة صلاح الدين",
+   "site": "https://zancojournal.su.edu.krd/index.php/JPESS",
+   "n": 62
+  },
+  {
+   "id": "j906",
+   "ar": "مجلة زانكو للقانون والسياسة",
+   "en": "Zanco Journal of Law and Politics",
+   "uni": "جامعة صلاح الدين",
+   "site": "https://zancojournal.su.edu.krd/index.php/JLP",
+   "n": 105
+  },
+  {
+   "id": "j907",
+   "ar": "مجلة بوليتكنك",
+   "en": "Polytechnic Journal",
+   "uni": "جامعة أربيل التقنية",
+   "site": "https://polytechnic-journal.epu.edu.iq/home/",
+   "n": 350
+  },
+  {
+   "id": "j908",
+   "ar": "مجلة ميتاني للعلوم الإنسانية والاجتماعية",
+   "en": "Mitanni Journal for Humanities and Social Sciences",
+   "uni": "جامعة أربيل التقنية",
+   "site": "https://journals.epu.edu.iq/index.php/Mitanni",
+   "n": 317
+  },
+  {
+   "id": "twejer",
+   "ar": "مجلة تويژەر",
+   "en": "Twejer",
+   "uni": "جامعة سوران",
+   "site": "https://journals.soran.edu.iq/index.php/Twejer/en",
+   "n": 808
+  },
+  {
+   "id": "j910",
+   "ar": "مجلة آرو العلمية لجامعة كويه",
+   "en": "ARO - The Scientific Journal of Koya University",
+   "uni": "جامعة كويه",
+   "site": "https://aro.koyauniversity.org/index.php/aro",
+   "n": 417
+  },
+  {
+   "id": "j911",
+   "ar": "مجلة جامعة كويه للعلوم الإنسانية والاجتماعية",
+   "en": "Koya University Journal of Humanities and Social Sciences",
+   "uni": "جامعة كويه",
+   "site": "https://jhss.koyauniversity.org/index.php/jhss",
+   "n": 589
+  },
+  {
+   "id": "j912",
+   "ar": "المجلة العلمية لجامعة جيهان - أربيل",
+   "en": "Cihan University-Erbil Scientific Journal",
+   "uni": "جامعة جيهان - أربيل",
+   "site": "https://journals.cihanuniversity.edu.iq/index.php/cuesj",
+   "n": 432
+  },
+  {
+   "id": "j913",
+   "ar": "مجلة جامعة جيهان - أربيل للعلوم الإنسانية والاجتماعية",
+   "en": "Cihan University-Erbil Journal of Humanities and Social Sciences",
+   "uni": "جامعة جيهان - أربيل",
+   "site": "https://journals.cihanuniversity.edu.iq/index.php/cuejhss",
+   "n": 261
+  },
+  {
+   "id": "eajse",
+   "ar": "المجلة الأوراسية للعلوم والهندسة",
+   "en": "Eurasian Journal of Science and Engineering",
+   "uni": "جامعة تيشك الدولية",
+   "site": "https://eajse.tiu.edu.iq/index.php/eajse",
+   "n": 468
+  },
+  {
+   "id": "ijsses",
+   "ar": "المجلة الدولية للعلوم الاجتماعية والدراسات التربوية",
+   "en": "International Journal of Social Sciences & Educational Studies",
+   "uni": "جامعة تيشك الدولية",
+   "site": "https://ijsses.tiu.edu.iq/index.php/ijsses",
+   "n": 734
+  },
+  {
+   "id": "ejmss",
+   "ar": "المجلة الأوراسية للإدارة والعلوم الاجتماعية",
+   "en": "Eurasian Journal of Management & Social Sciences",
+   "uni": "جامعة تيشك الدولية",
+   "site": "https://ejmss.tiu.edu.iq/index.php/ejmss",
+   "n": 102
+  },
+  {
+   "id": "j917",
+   "ar": "مجلة أربيل لطب الأسنان",
+   "en": "Erbil Dental Journal",
+   "uni": "جامعة هولير الطبية",
+   "site": "https://edj.hmu.edu.krd/index.php/journal",
+   "n": 201
+  },
+  {
+   "id": "j918",
+   "ar": "مجلة أربيل للتمريض والقبالة",
+   "en": "Erbil Journal of Nursing and Midwifery",
+   "uni": "جامعة هولير الطبية",
+   "site": "https://ejnm.hmu.edu.krd/index.php/ejnm",
+   "n": 157
+  },
+  {
+   "id": "j919",
+   "ar": "المجلة الطبية المتقدمة",
+   "en": "Advanced Medical Journal",
+   "uni": "المجلس الأعلى للاختصاصات الطبية في كوردستان",
+   "site": "https://amj.khcms.edu.krd/index.php/main",
+   "n": 569
+  },
+  {
+   "id": "j920",
+   "ar": "المجلة الأكاديمية لجامعة أربيل الدولية",
+   "en": "Academic Journal of International University of Erbil",
+   "uni": "جامعة أربيل الدولية",
+   "site": "https://journal.iue.edu.krd/index.php/public",
+   "n": 239
+  },
+  {
+   "id": "qalaai",
+   "ar": "مجلة قەڵای زانست العلمية",
+   "en": "Qalaai Zanist Scientific Journal",
+   "uni": "الجامعة اللبنانية الفرنسية",
+   "site": "https://journal.lfu.edu.krd/ojs/index.php/qzj",
+   "n": 1813
+  },
+  {
+   "id": "j922",
+   "ar": "مجلة السليمانية للعلوم الإنسانية",
+   "en": "Sulaimani Journal for Humanities",
+   "uni": "جامعة السليمانية",
+   "site": "https://sjh.univsul.edu.iq/",
+   "n": 1743
+  },
+  {
+   "id": "j923",
+   "ar": "مجلة السليمانية للعلوم الصرفة والتطبيقية",
+   "en": "Sulaimani Journal for Pure and Applied Sciences",
+   "uni": "جامعة السليمانية",
+   "site": "https://sjpas.univsul.edu.iq/",
+   "n": 949
+  },
+  {
+   "id": "j924",
+   "ar": "مجلة السليمانية لطب الأسنان",
+   "en": "Sulaimani Dental Journal",
+   "uni": "جامعة السليمانية",
+   "site": "https://sdj.univsul.edu.iq/",
+   "n": 260
+  },
+  {
+   "id": "j925",
+   "ar": "مجلة كلية طب السليمانية",
+   "en": "Journal of Sulaimani Medical College",
+   "uni": "جامعة السليمانية",
+   "site": "https://jsmc.univsul.edu.iq/",
+   "n": 501
+  },
+  {
+   "id": "j926",
+   "ar": "مجلة كوردستان للبحوث التطبيقية",
+   "en": "Kurdistan Journal of Applied Research",
+   "uni": "جامعة السليمانية التقنية",
+   "site": "https://kjar.spu.edu.iq/index.php/kjar",
+   "n": 473
+  },
+  {
+   "id": "j927",
+   "ar": "مجلة جامعة التنمية البشرية للعلوم والتكنولوجيا",
+   "en": "UHD Journal of Science and Technology",
+   "uni": "جامعة التنمية البشرية",
+   "site": "https://journals.uhd.edu.iq/index.php/uhdjst",
+   "n": 249
+  },
+  {
+   "id": "j928",
+   "ar": "مجلة جامعة التنمية البشرية",
+   "en": "Journal of University of Human Development",
+   "uni": "جامعة التنمية البشرية",
+   "site": "https://journals.uhd.edu.iq/index.php/juhd",
+   "n": 842
+  },
+  {
+   "id": "j929",
+   "ar": "مجلة جامعة حلبجة",
+   "en": "Halabja University Journal",
+   "uni": "جامعة حلبجة",
+   "site": "https://huj.uoh.edu.iq/",
+   "n": 534
+  },
+  {
+   "id": "j930",
+   "ar": "مجلة جامعة رابرين",
+   "en": "Journal of University of Raparin",
+   "uni": "جامعة رابرين",
+   "site": "https://journal.uor.edu.krd/",
+   "n": 1434
+  },
+  {
+   "id": "j931",
+   "ar": "مجلة جامعة كرميان",
+   "en": "Journal of Garmian University",
+   "uni": "جامعة كرميان",
+   "site": "https://jgu.garmian.edu.krd/",
+   "n": 1031
+  },
+  {
+   "id": "j932",
+   "ar": "مجلة باسر للعلوم الأساسية والتطبيقية",
+   "en": "Passer Journal of Basic and Applied Sciences",
+   "uni": "جامعة كرميان",
+   "site": "https://passer.garmian.edu.krd/",
+   "n": 435
+  },
+  {
+   "id": "j933",
+   "ar": "مجلة جرمو للعلوم الطبيعية والتكنولوجيا",
+   "en": "Charmo Journal of Natural Sciences and Technologies",
+   "uni": "جامعة جرمو",
+   "site": "https://cjnst.chu.edu.iq/",
+   "n": 24
+  },
+  {
+   "id": "zjse",
+   "ar": "مجلة زانين للعلوم والهندسة",
+   "en": "Zanin Journal of Science and Engineering",
+   "uni": "جامعة دهوك",
+   "site": "https://zjse.uod.ac/index.php/zjse",
+   "n": 88
+  },
+  {
+   "id": "zjhs",
+   "ar": "مجلة زانين للدراسات الإنسانية",
+   "en": "Zanin Journal of Humanities Studies",
+   "uni": "جامعة دهوك",
+   "site": "https://zjhs.uod.ac/index.php/pub",
+   "n": 26
+  },
+  {
+   "id": "yaqeen",
+   "ar": "مجلة يقين للدراسات القانونية",
+   "en": "Yaqeen Journal for Legal Studies",
+   "uni": "جامعة دهوك",
+   "site": "https://lawojs.online/index.php/law",
+   "n": 45
   }
  ]
 }
