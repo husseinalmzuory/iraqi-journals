@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "journals": [
   {
    "id": "bsj",
@@ -79,7 +79,7 @@
    "en": "Iraqi Journal of Medical Sciences",
    "uni": "جامعة النهرين",
    "site": "https://iraqijms.net/index.php/jms",
-   "n": 800
+   "n": 801
   },
   {
    "id": "ijas-k",
@@ -103,7 +103,7 @@
    "en": "journal of the college of basic education",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/339",
-   "n": 6731
+   "n": 6732
   },
   {
    "id": "j451",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1395
+   "n": 1429
   },
   {
    "id": "j35",
@@ -279,7 +279,7 @@
    "en": "Al-Academy",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/35",
-   "n": 1349
+   "n": 1350
   },
   {
    "id": "j33",
@@ -735,7 +735,7 @@
    "en": "Thi-Qar University Journal for Agricultural Researches",
    "uni": "جامعة ذي قار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/388",
-   "n": 641
+   "n": 645
   },
   {
    "id": "j88",
@@ -815,7 +815,7 @@
    "en": "Journal Of Wassit For Science & Medicine",
    "uni": "جامعة واسط",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/470",
-   "n": 557
+   "n": 558
   },
   {
    "id": "j32",
@@ -1455,7 +1455,7 @@
    "en": "Al-Farabi Journal of Engineering Sciences",
    "uni": "كلية الفارابي الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/97",
-   "n": 204
+   "n": 206
   },
   {
    "id": "j325",
@@ -2255,7 +2255,7 @@
    "en": "Iraqi Journal of Intelligent Computing and Informatics",
    "uni": "كلية شط العرب الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/360",
-   "n": 50
+   "n": 51
   },
   {
    "id": "j571",
@@ -2447,7 +2447,7 @@
    "en": "Nanar Journal for Humanities and Social Sciences",
    "uni": "كلية الحلة الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/219",
-   "n": 24
+   "n": 25
   },
   {
    "id": "j546",
@@ -3975,7 +3975,7 @@
    "en": "ARO - The Scientific Journal of Koya University",
    "uni": "جامعة كويه",
    "site": "https://aro.koyauniversity.org/index.php/aro",
-   "n": 417
+   "n": 418
   },
   {
    "id": "j911",
