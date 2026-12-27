@@ -36,3 +36,4 @@ main section{margin-block:28px}main h2{font-size:22px;margin:0 0 10px}small{colo
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0}.tags span{border:1px solid var(--line);border-radius:20px;padding:2px 12px;font-size:15px}
 .seen,.names{list-style:none;margin:14px 0 0;padding:0}.seen li{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-bottom:12px}.seen p{margin:0 0 8px}.names li{padding-block:8px;border-bottom:1px solid var(--line)}blockquote{margin:10px 0 0;padding-inline-start:12px;border-inline-start:3px solid var(--line)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
+.rightsline{padding-block:18px;border-top:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center}.rights h1{font-size:clamp(26px,4vw,38px)}.rights h2{margin-top:28px}.rights ul{padding-inline-start:22px;margin:0}.rights li{margin-bottom:8px}

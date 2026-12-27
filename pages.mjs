@@ -11,6 +11,7 @@ const VER = hash(fs.readdirSync(path.join(here, 'public')).filter(f => /\.(js|cs
 const swap = (f, a, b) => { const x = path.join(dist, f), s = fs.readFileSync(x, 'utf8'); if (s.split(a).length !== 2) throw new Error(`${f}: ${a}`); fs.writeFileSync(x, s.replace(a, () => b)); };
 swap('paper.js', "'./norm.js'", `'./norm.js?v=${VER}'`); swap('paper.html', 'src="paper.js"', `src="paper.js?v=${VER}"`); swap('paper.html', 'href="style.css"', `href="style.css?v=${VER}"`);
 fs.writeFileSync(path.join(dist, '404.html'), fs.readFileSync(path.join(dist, '404.html'), 'utf8').replaceAll('%BASE%', base));
+swap('rights.html', 'href="style.css"', `href="style.css?v=${VER}"`);
 swap('app.js', "'./norm.js'", `'./norm.js?v=${VER}'`); swap('index.html', 'src="app.js"', `src="app.js?v=${VER}"`); swap('index.html', 'href="style.css"', `href="style.css?v=${VER}"`);
 for (const d of ['d', 'i', 'a']) fs.mkdirSync(path.join(dist, 'data', d), { recursive: true });
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -54,7 +55,7 @@ console.log('papers', docs.length, 'journals', journals.length, 'words', T.size,
 
 // 3) الصفحات الثابتة
 const urls = ['/'], up = '../../';
-const shell = (title, desc, rel, body, extra = '') => `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(base + rel)}"><link rel="stylesheet" href="${up}style.css?v=${VER}"></head><body><header class="band"><nav><a class="brand" href="${up}">${SITE}</a><a href="${up}">بحث</a></nav></header><main class="band">${body}</main>${extra}</body></html>`;
+const shell = (title, desc, rel, body, extra = '') => `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(base + rel)}"><link rel="stylesheet" href="${up}style.css?v=${VER}"></head><body><header class="band"><nav><a class="brand" href="${up}">${SITE}</a><a href="${up}">بحث</a></nav></header><main class="band">${body}</main><footer class="band rightsline">© 2026 فهرس المجلات العراقية. جميع الحقوق محفوظة، ويُمنع نسخ البيانات أو سحبها. <a href="${up}rights.html">الشروط</a></footer>${extra}</body></html>`;
 const write = (rel, html) => { out(rel, html); urls.push('/' + rel.replace(/index\.html$/, '')); }, label = y => y || 'سنة غير مذكورة';
 const by = new Map(); docs.forEach(d => { if (!by.has(d.ji)) by.set(d.ji, new Map()); const m = by.get(d.ji); if (!m.has(d.y)) m.set(d.y, []); m.get(d.y).push(d); });
 for (const [ji, years] of by) { const j = journals[ji]; fs.mkdirSync(path.join(dist, 'p', j.id), { recursive: true });

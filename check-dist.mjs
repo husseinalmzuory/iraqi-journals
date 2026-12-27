@@ -13,3 +13,4 @@ const cov = JSON.parse(fs.readFileSync('dist/covers/index.json')).covers, gone =
 if (gone.length) process.exit(1);
 const pages = fs.readdirSync('dist', { recursive: true }).filter(f => f.endsWith('.html')), open = pages.filter(f => !fs.readFileSync('dist/' + f, 'utf8').includes('content="noindex')); console.log('hidden from search', pages.length - open.length, 'of', pages.length);
 if (open.length || fs.existsSync('dist/sitemap.xml')) process.exit(1);
+const bare = pages.filter(f => !/^(404|rights)\.html$/.test(f) && !fs.readFileSync('dist/' + f, 'utf8').includes('rights.html')); console.log('without the rights line', bare.length); if (bare.length) process.exit(1);
