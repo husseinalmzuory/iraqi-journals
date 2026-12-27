@@ -11,3 +11,5 @@ const whole = ordered === M.total && ord.size === M.total && [...ord].every(i =>
 if (miss || bad || !whole) process.exit(1);
 const cov = JSON.parse(fs.readFileSync('dist/covers/index.json')).covers, gone = Object.entries(cov).filter(([, f]) => !/^https:/.test(f) && !fs.existsSync('dist/covers/' + f.split('?')[0])); console.log('covers', Object.keys(cov).length, 'missing files', gone.length);
 if (gone.length) process.exit(1);
+const pages = fs.readdirSync('dist', { recursive: true }).filter(f => f.endsWith('.html')), open = pages.filter(f => !fs.readFileSync('dist/' + f, 'utf8').includes('content="noindex')); console.log('hidden from search', pages.length - open.length, 'of', pages.length);
+if (open.length || fs.existsSync('dist/sitemap.xml')) process.exit(1);

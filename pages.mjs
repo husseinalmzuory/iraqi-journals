@@ -1,4 +1,4 @@
-// ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها + خريطة الموقع
+// ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها
 // BASE_URL=https://user.github.io/repo node pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
 import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js'; import { facts, boxesHtml, badges, stars, issnHtml, journalHtml, publish } from './facts.mjs';
@@ -54,7 +54,7 @@ console.log('papers', docs.length, 'journals', journals.length, 'words', T.size,
 
 // 3) الصفحات الثابتة
 const urls = ['/'], up = '../../';
-const shell = (title, desc, rel, body, extra = '') => `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(base + rel)}"><link rel="stylesheet" href="${up}style.css?v=${VER}"></head><body><header class="band"><nav><a class="brand" href="${up}">${SITE}</a><a href="${up}">بحث</a></nav></header><main class="band">${body}</main>${extra}</body></html>`;
+const shell = (title, desc, rel, body, extra = '') => `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(base + rel)}"><link rel="stylesheet" href="${up}style.css?v=${VER}"></head><body><header class="band"><nav><a class="brand" href="${up}">${SITE}</a><a href="${up}">بحث</a></nav></header><main class="band">${body}</main>${extra}</body></html>`;
 const write = (rel, html) => { out(rel, html); urls.push('/' + rel.replace(/index\.html$/, '')); }, label = y => y || 'سنة غير مذكورة';
 const by = new Map(); docs.forEach(d => { if (!by.has(d.ji)) by.set(d.ji, new Map()); const m = by.get(d.ji); if (!m.has(d.y)) m.set(d.y, []); m.get(d.y).push(d); });
 for (const [ji, years] of by) { const j = journals[ji]; fs.mkdirSync(path.join(dist, 'p', j.id), { recursive: true });
@@ -65,6 +65,5 @@ for (const [ji, years] of by) { const j = journals[ji]; fs.mkdirSync(path.join(d
 const ix = path.join(dist, 'index.html'), h = fs.readFileSync(ix, 'utf8'), mark = '<div id="journals"></div>'; if (!h.includes(mark)) throw new Error('journals list not found');
 const facts0 = new Map(known.map(k => [k.id, k])), unis = Map.groupBy(journals, j => j.uni);
 fs.writeFileSync(ix, h.replace(mark, () => `<div id="journals">${[...unis].sort((a, b) => b[1].length - a[1].length).map(([u, l]) => `<details><summary>${esc(u)} (${l.length})</summary><ul>${l.map(j => `<li>${badge(j.ar, j.uni)}<a href="p/${j.id}/">${esc(j.ar)}</a> (${j.n})${badges(facts0.get(j.id))}${boxesHtml(facts0.get(j.id))}</li>`).join('')}</ul></details>`).join('')}</div>`).replace('</head>', () => `<link rel="canonical" href="${base}/"></head>`));
-const maps = []; for (let i = 0; i < urls.length; i += 40000) { const f = `sitemap-${maps.length + 1}.xml`; out(f, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.slice(i, i + 40000).map(u => `<url><loc>${esc(base + u)}</loc></url>`).join('\n')}</urlset>`); maps.push(f); }
-out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${maps.map(f => `<sitemap><loc>${base}/${f}</loc></sitemap>`).join('')}</sitemapindex>`);
+// لا خريطة للموقع، وكل صفحة تطلب من محركات البحث ألا تعرضها (robots): قرار صاحب الموقع في 28/12/2026
 out('.nojekyll', ''); console.log('links', urls.length, '| base', base);
