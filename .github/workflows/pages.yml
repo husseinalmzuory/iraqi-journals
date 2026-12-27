@@ -31,7 +31,6 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - name: بناء الموقع وفحصه
-        if: github.event_name == 'push' || steps.update.outputs.added != '0'
         run: node test.mjs && node pages.mjs && node check-dist.mjs
         env:
           BASE_URL: ${{ steps.pages.outputs.base_url }}
@@ -44,9 +43,7 @@ jobs:
           git commit -m "Daily update: ${{ steps.update.outputs.added }} new papers"
           git push
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name == 'push' || steps.update.outputs.added != '0'
         with:
           path: dist
       - id: deploy
-        if: github.event_name == 'push' || steps.update.outputs.added != '0'
         uses: actions/deploy-pages@v4
