@@ -11,7 +11,8 @@ export const crossrefRow = (w, j) => {
   const ts = [...(w.title ?? []), ...(w['original-title'] ?? [])].map(clean).filter(Boolean), url = fixUrl(w.resource?.primary?.URL ?? '', j);
   if (!/^https?:\/\//.test(url) || !ts.length || NOTPAPER.test(ts[0]) || !/\p{L}{3}/u.test(ts[0]) || /\?{4}/.test(ts[0])) return null;
   const cs = uniq((w.author ?? []).map(x => clean(x.name ?? [x.given, x.family].filter(Boolean).join(' '))).flatMap(split).map(name)), y = w.issued?.['date-parts']?.[0]?.[0];
-  return [ts.find(t => AR.test(t)) ?? '', ts.find(t => !AR.test(t)) ?? '', cs.filter(c => AR.test(c)), cs.filter(c => !AR.test(c)), y >= 1950 && y <= NOW ? y : 0, clean(w.volume ?? ''), clean(w.issue ?? ''), url, w.DOI];
+  const igj = w.DOI.match(/^10\.46717\/igj\.(?:20\d\d\.)?(\d+)\.(\d[a-z]?)\./i); // المجلة الجيولوجية تكتب المجلد والعدد في رقم DOI وحده
+  return [ts.find(t => AR.test(t)) ?? '', ts.find(t => !AR.test(t)) ?? '', cs.filter(c => AR.test(c)), cs.filter(c => !AR.test(c)), y >= 1950 && y <= NOW ? y : 0, clean(w.volume ?? igj?.[1] ?? ''), clean(w.issue ?? igj?.[2].toUpperCase() ?? ''), url, w.DOI];
 };
 // سجل OAI-PMH: يعيد الصف، أو سبب الاستبعاد نصاً
 export function oaiRow(r) {

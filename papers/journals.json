@@ -4184,6 +4184,54 @@
    "uni": "جامعة دهوك",
    "site": "https://lawojs.online/index.php/law",
    "n": 45
+  },
+  {
+   "id": "j934",
+   "ar": "المجلة البابلية لتعلم الآلة",
+   "en": "Babylonian Journal of Machine Learning",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://mesopotamian.press/journals/index.php/BJML",
+   "n": 60
+  },
+  {
+   "id": "j935",
+   "ar": "المجلة البابلية للذكاء الاصطناعي",
+   "en": "Babylonian Journal of Artificial Intelligence",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://mesopotamian.press/journals/index.php/BJAI",
+   "n": 60
+  },
+  {
+   "id": "j936",
+   "ar": "المجلة البابلية للهندسة الميكانيكية",
+   "en": "Babylonian Journal of Mechanical Engineering",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://map.researchcommons.org/bjme",
+   "n": 48
+  },
+  {
+   "id": "j937",
+   "ar": "مجلة بلاد مابين النهرين للهندسة المدنية",
+   "en": "Mesopotamian Journal of Civil Engineering",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://mesopotamian.press/journals/index.php/MJCE",
+   "n": 46
+  },
+  {
+   "id": "j938",
+   "ar": "مجلة بلاد مابين النهرين للبيانات الضخمة",
+   "en": "Mesopotamian Journal of Big Data",
+   "uni": "جامعة الامام جعفر الصادق",
+   "site": "https://map.researchcommons.org/mjbd",
+   "n": 100
+  },
+  {
+   "id": "j939",
+   "ar": "المجلة الجيولوجية العراقية",
+   "en": "Iraqi Geological Journal",
+   "uni": "اتحاد الجيولوجيين العراقيين",
+   "site": "https://igj-iraq.org/",
+   "n": 1349
   }
  ]
 }

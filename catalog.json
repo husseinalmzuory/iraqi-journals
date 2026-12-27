@@ -324,5 +324,11 @@
 {"id":"j930","ar":"مجلة جامعة رابرين","en":"Journal of University of Raparin","uni":"جامعة رابرين","site":"https://journal.uor.edu.krd/","issn":["2410-1036","2522-7130"],"dois":1445},
 {"id":"j931","ar":"مجلة جامعة كرميان","en":"Journal of Garmian University","uni":"جامعة كرميان","site":"https://jgu.garmian.edu.krd/","issn":["2522-3879"],"dois":1033},
 {"id":"j932","ar":"مجلة باسر للعلوم الأساسية والتطبيقية","en":"Passer Journal of Basic and Applied Sciences","uni":"جامعة كرميان","site":"https://passer.garmian.edu.krd/","issn":["2706-5944","2706-5952"],"dois":438},
-{"id":"j933","ar":"مجلة جرمو للعلوم الطبيعية والتكنولوجيا","en":"Charmo Journal of Natural Sciences and Technologies","uni":"جامعة جرمو","site":"https://cjnst.chu.edu.iq/","issn":["3006-0915","3134-5786"],"dois":27}
+{"id":"j933","ar":"مجلة جرمو للعلوم الطبيعية والتكنولوجيا","en":"Charmo Journal of Natural Sciences and Technologies","uni":"جامعة جرمو","site":"https://cjnst.chu.edu.iq/","issn":["3006-0915","3134-5786"],"dois":27},
+{"id":"j934","ar":"المجلة البابلية لتعلم الآلة","en":"Babylonian Journal of Machine Learning","uni":"جامعة الامام جعفر الصادق","site":"https://mesopotamian.press/journals/index.php/BJML","issn":["3006-5429"],"dois":60},
+{"id":"j935","ar":"المجلة البابلية للذكاء الاصطناعي","en":"Babylonian Journal of Artificial Intelligence","uni":"جامعة الامام جعفر الصادق","site":"https://mesopotamian.press/journals/index.php/BJAI","issn":["3006-5437"],"dois":60},
+{"id":"j936","ar":"المجلة البابلية للهندسة الميكانيكية","en":"Babylonian Journal of Mechanical Engineering","uni":"جامعة الامام جعفر الصادق","site":"https://map.researchcommons.org/bjme","issn":["3006-5410"],"dois":48},
+{"id":"j937","ar":"مجلة بلاد مابين النهرين للهندسة المدنية","en":"Mesopotamian Journal of Civil Engineering","uni":"جامعة الامام جعفر الصادق","site":"https://mesopotamian.press/journals/index.php/MJCE","issn":["3006-1148"],"dois":46},
+{"id":"j938","ar":"مجلة بلاد مابين النهرين للبيانات الضخمة","en":"Mesopotamian Journal of Big Data","uni":"جامعة الامام جعفر الصادق","site":"https://map.researchcommons.org/mjbd","issn":["2958-6453"],"dois":100},
+{"id":"j939","ar":"المجلة الجيولوجية العراقية","en":"Iraqi Geological Journal","uni":"اتحاد الجيولوجيين العراقيين","site":"https://igj-iraq.org/","issn":["2414-6064","2663-8754"],"dois":1349}
 ]
