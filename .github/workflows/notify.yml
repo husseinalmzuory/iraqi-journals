@@ -1,0 +1,61 @@
+# إشعار الأعداد الجديدة لتطبيق «قبول»: الساعة 7 مساءً بتوقيت بغداد، مرة واحدة، وفقط إن أصدرت مجلة عدداً جديداً
+# مواعيد GitHub تتأخر ساعات، لذلك تبدأ المهمة مبكراً أكثر من مرة: أول واحدة مناسبة تنتظر السابعة وترسل، والباقي لا يفعل شيئاً
+# تشغيلها يدوياً يفحص الربط فقط ولا يرسل شيئاً
+name: إشعار الأعداد الجديدة
+on:
+  schedule:
+    - cron: '23 7,9,11,13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write # هوية مؤقتة للإرسال، فلا مفتاح محفوظ
+concurrency:
+  group: notify-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: ما أُعلن من قبل
+        uses: actions/cache/restore@v4
+        with:
+          path: sent.json
+          key: sent-none
+          restore-keys: sent-
+      - id: plan
+        run: node notify.mjs plan sent.json
+      - name: انتظار السابعة مساءً
+        if: github.event_name == 'schedule' && steps.plan.outputs.go == 'wait'
+        run: |
+          sleep ${{ steps.plan.outputs.wait }}
+          git pull -q --ff-only || true
+      - id: auth
+        if: github.event_name == 'workflow_dispatch' || steps.plan.outputs.go == 'wait'
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/385569478709/locations/global/workloadIdentityPools/github/providers/iraqi-journals
+          service_account: qabool-notify@qabool-c95a1.iam.gserviceaccount.com
+          token_format: access_token
+          create_credentials_file: false
+      - name: فحص الربط دون إرسال
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          curl -sS --fail-with-body -H "Authorization: Bearer $TOKEN" -H 'Content-Type: application/json' -d '{"validate_only":true,"message":{"topic":"new-issues","notification":{"title":"check"}}}' https://fcm.googleapis.com/v1/projects/qabool-c95a1/messages:send
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+      - name: الإرسال
+        if: github.event_name == 'schedule' && steps.plan.outputs.go == 'wait'
+        run: node notify.mjs send sent.json
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+      - name: حفظ ما أُعلن
+        if: github.event_name == 'schedule' && steps.plan.outputs.go == 'wait'
+        uses: actions/cache/save@v4
+        with:
+          path: sent.json
+          key: sent-${{ steps.plan.outputs.today }}
