@@ -1,7 +1,7 @@
 // ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها
 // BASE_URL=https://user.github.io/repo node pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
-import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js'; import { facts, boxesHtml, badges, stars, issnHtml, journalHtml, publish } from './facts.mjs'; import { page } from './news.mjs';
+import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js'; import { facts, boxesHtml, badges, stars, issnHtml, journalHtml, publish } from './facts.mjs'; import { page, newestFirst } from './news.mjs';
 const here = import.meta.dirname, dist = path.join(here, 'dist'), src = path.join(here, 'papers');
 const base = (process.env.BASE_URL || 'http://localhost:4173').replace(/\/+$/, ''), CHUNK = 100, SHARD = 120000, SITE = 'فهرس المجلات العراقية';
 fs.rmSync(dist, { recursive: true, force: true }); fs.cpSync(path.join(here, 'public'), dist, { recursive: true });
@@ -31,8 +31,8 @@ journals.forEach((j, ji) => { const used = new Set();
     const s0 = raw.replace(/[^\w]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase().slice(0, 90) || 'x'; let slug = s0; for (let k = 2; used.has(slug); k++) slug = s0 + '-' + k; used.add(slug);
     docs.push({ ji, ta, te, aa, ae, y, v, no, url, doi, slug });
   } });
-docs.sort((a, b) => (b.y || 0) - (a.y || 0) || a.ji - b.ji);
-const runs = []; for (const d of docs) { const r = runs.at(-1); if (r && r[0] === d.y && r[1] === d.ji) r[2]++; else runs.push([d.y, d.ji, 1]); }
+const groups = newestFirst(docs, JSON.parse(fs.readFileSync(path.join(src, 'news.json'))), journals.map(j => j.id)); docs.length = 0; for (const g of groups) for (const d of g) docs.push(d);
+const runs = groups.map(g => [g[0].y, g[0].ji, g.length]); // كل سطر عدد واحد
 const shown = d => d.ta && d.aa.length || !d.ae.length ? d.aa : d.ae;
 for (let i = 0; i < docs.length; i += CHUNK) out(`data/d/${i / CHUNK}.json`, json(docs.slice(i, i + CHUNK).map(d => [d.ta || d.te, shown(d).join(d.aa.length && shown(d) === d.aa ? '، ' : ', '), d.slug])));
 // الترتيب الأبجدي للعناوين: العربية ثم الإنكليزية. كل رقم بحث في 4 خانات (أساس 36)، و20000 رقم في الملف
