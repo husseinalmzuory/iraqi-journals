@@ -1,7 +1,7 @@
 // ينتج نسخة النشر في dist: الموقع + فهرس بحث مجزأ + ملفات تفاصيل تعرضها paper.html + صفحات المجلات وسنواتها
 // BASE_URL=https://user.github.io/repo node pages.mjs
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
-import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js'; import { facts, boxesHtml, badges, stars, issnHtml, journalHtml, publish } from './facts.mjs';
+import { titleKey, norm, tokens, bucket, mark as badge } from './public/norm.js'; import { facts, boxesHtml, badges, stars, issnHtml, journalHtml, publish } from './facts.mjs'; import { page } from './news.mjs';
 const here = import.meta.dirname, dist = path.join(here, 'dist'), src = path.join(here, 'papers');
 const base = (process.env.BASE_URL || 'http://localhost:4173').replace(/\/+$/, ''), CHUNK = 100, SHARD = 120000, SITE = 'فهرس المجلات العراقية';
 fs.rmSync(dist, { recursive: true, force: true }); fs.cpSync(path.join(here, 'public'), dist, { recursive: true });
@@ -20,6 +20,7 @@ const { updated, journals } = JSON.parse(fs.readFileSync(path.join(src, 'journal
 // على GitHub تُجلب التجارب والأجور من جديد عند كل بناء
 if (process.env.CI || !fs.existsSync(path.join(here, 'live.json'))) await import('./live.mjs');
 const live = JSON.parse(fs.readFileSync(path.join(here, 'live.json'))), known = journals.map(j => facts(j.id, live)), covers = JSON.parse(fs.readFileSync(path.join(here, 'public/covers/index.json'))).covers; publish(dist);
+fs.writeFileSync(path.join(dist, 'info/news.json'), JSON.stringify(page(JSON.parse(fs.readFileSync(path.join(src, 'news.json'))), id => JSON.parse(fs.readFileSync(path.join(src, id + '.json'))), new Map(journals.map(j => [j.id, j.ar])))));
 const cover = (j, up) => { const f = covers[j.id]; return f ? `<img class="cover" src="${esc(/^https:/.test(f) ? f : up + 'covers/' + encodeURI(f))}" alt="غلاف ${esc(j.ar)}" loading="lazy">` : badge(j.ar, j.uni); };
 
 // 1) كل البحوث مرتبة من الأحدث، ورقم البحث هو موقعه في هذا الترتيب

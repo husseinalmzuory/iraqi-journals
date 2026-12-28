@@ -2,7 +2,7 @@
 // update-state.json يحفظ تاريخ آخر نجاح لكل مصدر، فإذا تعطل مصدر يُعوّض ما فاته في المرة التالية
 import fs from 'node:fs'; import path from 'node:path';
 import { journals as own } from './journals.mjs'; import { fixYears } from './clean.mjs'; import { norm } from './public/norm.js';
-import { load, save, crossrefRow, oaiRow, iasjRow, iasjKey } from './rows.mjs'; import * as iasj from './iasj.mjs';
+import { load, save, crossrefRow, oaiRow, iasjRow, iasjKey } from './rows.mjs'; import * as iasj from './iasj.mjs'; import { record } from './news.mjs';
 const here = import.meta.dirname, rd = f => JSON.parse(fs.readFileSync(path.join(here, f))), only = process.argv.slice(2), want = s => !only.length || only.includes(s);
 const S = rd('update-state.json'), J = rd('papers/journals.json'), cat = rd('catalog.json'), ci = rd('catalog-iasj.json'), DAY = 864e5, day = t => new Date(t).toISOString().slice(0, 10), today = day(Date.now());
 const LIMIT = 6000, sleep = ms => new Promise(r => setTimeout(r, ms)), P = new Map(J.journals.map(j => [j.id, load(j.id)])), before = new Map([...P].map(([k, l]) => [k, l.length])), touched = new Set(), report = [];
@@ -52,6 +52,6 @@ const sum = report.map(r => `| ${r.src} | ${r.ok ? 'يعمل' : 'تعذر'} | ${
 if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `بحوث جديدة: ${total}\n\n| المصدر | الحالة | الجديد | ملاحظة |\n|---|---|---|---|\n${sum}\n`);
 if (total > LIMIT) { console.log('too many new papers, nothing saved:', total); process.exit(1); }
 for (const id of touched) { const l = P.get(id).sort((a, b) => b[4] - a[4]); save(id, l); const m = J.journals.find(j => j.id === id); if (m) m.n = l.length; else { const j = [...cat, ...ci].find(j => j.id === id); J.journals.push({ id, ar: j.ar, en: j.en, uni: j.uni, site: j.site, n: l.length }); } }
-if (total) { J.updated = today; fs.writeFileSync(path.join(here, 'papers', 'journals.json'), JSON.stringify(J, null, 1)); fs.writeFileSync(path.join(here, 'update-state.json'), JSON.stringify(S) + '\n'); }
+if (total) { J.updated = today; fs.writeFileSync(path.join(here, 'papers', 'journals.json'), JSON.stringify(J, null, 1)); fs.writeFileSync(path.join(here, 'update-state.json'), JSON.stringify(S) + '\n'); try { record(); } catch (e) { console.warn('new issues:', e.message); } }
 set('added', total); set('failed', report.filter(r => !r.ok).length); console.log('ADDED', total, 'journals', touched.size, 'sources failed', report.filter(r => !r.ok).length, 'of', report.length);
 if (report.length && report.every(r => !r.ok)) process.exit(1);
