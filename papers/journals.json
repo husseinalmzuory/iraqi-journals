@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "journals": [
   {
    "id": "bsj",
@@ -47,7 +47,7 @@
    "en": "Journal of University of Babylon for Pure and Applied Sciences",
    "uni": "جامعة بابل",
    "site": "https://www.journalofbabylon.com/index.php/JUBPAS",
-   "n": 1342
+   "n": 1343
   },
   {
    "id": "wjfh",
@@ -119,7 +119,7 @@
    "en": "Journal of Tikrit University for Humanities",
    "uni": "جامعة تكريت",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/408",
-   "n": 3679
+   "n": 3710
   },
   {
    "id": "j471",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1453
+   "n": 1495
   },
   {
    "id": "j35",
@@ -287,7 +287,7 @@
    "en": "The Iraqi Journal of Veterinary Medicine",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/33",
-   "n": 1231
+   "n": 1237
   },
   {
    "id": "j301",
@@ -351,7 +351,7 @@
    "en": "Al-Bahith Journal",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
-   "n": 1139
+   "n": 1148
   },
   {
    "id": "j406",
@@ -735,7 +735,7 @@
    "en": "Thi-Qar University Journal for Agricultural Researches",
    "uni": "جامعة ذي قار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/388",
-   "n": 646
+   "n": 649
   },
   {
    "id": "j88",
@@ -823,7 +823,7 @@
    "en": "ALBAHITH ALALAMI",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/32",
-   "n": 461
+   "n": 466
   },
   {
    "id": "j402",
@@ -1015,7 +1015,7 @@
    "en": "Iraqi Journal of Hematology",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/320",
-   "n": 425
+   "n": 431
   },
   {
    "id": "j453",
@@ -1391,7 +1391,7 @@
    "en": "Journal of Kufa - physics",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/441",
-   "n": 207
+   "n": 216
   },
   {
    "id": "j334",
@@ -1527,7 +1527,7 @@
    "en": "Duhok Medical Journal",
    "uni": "جامعة دهوك",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/421",
-   "n": 175
+   "n": 177
   },
   {
    "id": "j129",
@@ -1671,7 +1671,7 @@
    "en": "Research and Islamic Studies Journal",
    "uni": "ديوان الوقف السني",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/369",
-   "n": 192
+   "n": 201
   },
   {
    "id": "j426",
@@ -4183,7 +4183,7 @@
    "en": "Yaqeen Journal for Legal Studies",
    "uni": "جامعة دهوك",
    "site": "https://lawojs.online/index.php/law",
-   "n": 45
+   "n": 52
   },
   {
    "id": "j934",
