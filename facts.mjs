@@ -34,7 +34,7 @@ export function feeOf(j) {
   if (j.official?.fees?.length) return [amount(j.official.fees[0]), null];
   const f = j.profile?.fees, x = f?.iqd, text = typeof x === 'number' ? iqd(x) : x === 'مجاناً' ? 'مجاني' : typeof x === 'string' ? x : null;
   if (text == null && j.stats.local_fee_iqd != null) return [iqd(j.stats.local_fee_iqd), tries(j.stats.fees_n)];
-  return [text, f?.src === 'DOAJ' ? 'معلن في DOAJ' : 'معلن من المجلة'];
+  return [text, f?.src === 'DOAJ' ? 'معلن في DOAJ' : f?.low === 1 ? 'أقل أجر معلن' : 'معلن من المجلة'];
 }
 /// المربعات الثلاثة التي تظهر دائماً: [العنوان، القيمة أو null، على ماذا تستند]
 export function boxes(j) {
@@ -57,10 +57,11 @@ export const stars = j => j.stats.rating == null ? '' : `<span class="rate"><spa
 const CATEGORY = { iraqi: 'باحث عراقي', international: 'خارج العراق', conference: 'مؤتمر' };
 function feesHtml(j) { const f = j.profile.fees, o = j.official, l = [];
   for (const x of o?.fees ?? []) l.push([esc(CATEGORY[x.category] ?? x.category), esc(amount(x)) + src(o.fees_source)]);
-  if (f?.iqd != null) l.push(['الباحث العراقي', esc(typeof f.iqd === 'number' ? iqd(f.iqd) : f.iqd) + src(f.u) + (f.src === 'DOAJ' ? f.iqd === 'مجاناً' ? '<br><small>من فهرس DOAJ، ولم نجد تأكيداً في موقع المجلة. اسأل المجلة قبل التقديم.</small>' : ' <small>من فهرس DOAJ</small>' : '')]);
-  if (f?.foreign) l.push(['من خارج العراق', esc(f.foreign) + (f.iqd == null ? src(f.u) : '')]);
+  for (const [k, v] of f?.rows ?? []) l.push([esc(k), esc(v)]);
   if (j.stats.local_fee_iqd != null) l.push(['معدل ما دفعه الباحثون العراقيون', `${iqd(j.stats.local_fee_iqd)} <small>(${tries(j.stats.fees_n)})</small>`]);
-  return dl(l) + (f?.more ? '<p class="note">تذكر المجلة مبالغ أخرى حسب الحالة، مثل اللقب العلمي أو الصفحات الإضافية. افتح المصدر للتفاصيل.</p>' : '') + (f && f.iqd == null && !f.foreign ? `<p>${a(f.u, 'صفحة الأجور في موقع المجلة')}</p>` : ''); }
+  if (!f) return dl(l); if (!f.rows) return dl(l) + `<p>${a(f.u, 'صفحة الأجور في موقع المجلة')}</p>`;
+  const about = [f.q === 1 && 'غير مؤكد', f.src === 'DOAJ' && 'من فهرس DOAJ', f.at && 'آخر تحقق ' + dmy(f.at)].filter(Boolean).join(' • ');
+  return dl(l) + `<p class="note">${f.note ? esc(f.note) + '<br>' : ''}${about}${src(f.u)}</p>`; }
 function timesHtml(j) { const s = j.stats, y = j.dates?.y ?? [2025, 2026], k = j.dates?.k ?? 0, cut = k ? `لم نحسب ${k === 1 ? 'بحثاً واحداً لأن مدته' : k === 2 ? 'بحثين لأن مدتهما' : `${k} ${k <= 10 ? 'بحوث' : 'بحثاً'} لأن مدتها`} بعيدة عن أغلبية بحوث المجلة. ` : '', iss = (j.dates?.i ?? []).map(esc), from = iss.length > 1 ? 'بحوث هذه الأعداد الرسمية: ' + iss.join('، ') : iss.length ? 'بحوث هذا العدد الرسمي: ' + iss[0] : `بحوث الأعداد الرسمية ${y[0] === y.at(-1) ? 'لسنة ' + y[0] : `بين ${y[0]} و${y.at(-1)}`}`, row = (k, t) => s[k].average == null ? null : [t, `<b>${s[k].average === 0 ? 'في اليوم نفسه' : 'بمعدل ' + after(s[k].average)}</b><br><small>${s[k].n > 1 ? (s[k].min === s[k].max ? 'المدة نفسها في كل البحوث' : `من ${s[k].min === 0 ? 'اليوم نفسه' : after(s[k].min)} إلى ${after(s[k].max)}`) + '، ' : ''}${sampleOf(s[k])}</small>`];
   const t = dl([row('acceptance', 'من الاستلام إلى القبول'), row('online', 'من القبول إلى الإتاحة على الموقع'), row('publication', 'من القبول إلى النشر في العدد'), row('total_online', 'المدة كاملة حتى الإتاحة على الموقع'), row('total_duration', 'المدة كاملة حتى النشر')]); if (!t) return '';
   return t + `<p class="note">${j.dates?.o != null ? 'الإتاحة على الموقع تعني ظهور البحث وحده على الإنترنت، وقد يسبق ذلك صدور عدده. ' : ''}المعدل هو مجموع المدد مقسوماً على عددها، ولكل بحث أو تجربة الوزن نفسه. ${j.dates ? `البحوث الموثّقة تواريخها مطبوعة على ${from}. ${cut}` : ''}لا تلتزم المجلة بهذه المدد.</p>`
@@ -86,4 +87,4 @@ export const issnHtml = j => j.issn.length ? `<p class="where">ISSN: <span dir="
 /// ما ينزّله التطبيق: كل ملف وبصمته، فلا ينزّل إلا ما تغيّر
 export function publish(dist) { const to = path.join(dist, 'info'), files = {}; fs.mkdirSync(to, { recursive: true });
   for (const f of FILES) { const b = fs.readFileSync(path.join(here, 'info', f + '.json')); fs.writeFileSync(path.join(to, f + '.json'), b); files[f] = sha(b); }
-  fs.writeFileSync(path.join(to, 'index.json'), JSON.stringify({ format: 1, files })); }
+  fs.writeFileSync(path.join(to, 'index.json'), JSON.stringify({ format: 1, edition: info.profiles.edition, files })); }
