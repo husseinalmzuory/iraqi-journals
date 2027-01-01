@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "journals": [
   {
    "id": "bsj",
@@ -15,7 +15,7 @@
    "en": "Iraqi Journal of Science",
    "uni": "جامعة بغداد",
    "site": "https://ijs.uobaghdad.edu.iq/index.php/eijs",
-   "n": 5899
+   "n": 5901
   },
   {
    "id": "jeh",
@@ -79,7 +79,7 @@
    "en": "Iraqi Journal of Medical Sciences",
    "uni": "جامعة النهرين",
    "site": "https://iraqijms.net/index.php/jms",
-   "n": 807
+   "n": 810
   },
   {
    "id": "ijas-k",
@@ -119,7 +119,7 @@
    "en": "Journal of Tikrit University for Humanities",
    "uni": "جامعة تكريت",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/408",
-   "n": 3764
+   "n": 3796
   },
   {
    "id": "j471",
@@ -207,7 +207,7 @@
    "en": "Mesopotamia Journal of Agriculture",
    "uni": "جامعة الموصل",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/314",
-   "n": 1631
+   "n": 1639
   },
   {
    "id": "j430",
@@ -215,7 +215,7 @@
    "en": "AL Ghary Journal of Economic and Administrative Sciences",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/430",
-   "n": 1449
+   "n": 1451
   },
   {
    "id": "j414",
@@ -255,7 +255,7 @@
    "en": "JOURNAL OF EDUCATION AND SCIENCE",
    "uni": "جامعة الموصل",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/307",
-   "n": 1543
+   "n": 1553
   },
   {
    "id": "j154",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1536
+   "n": 1537
   },
   {
    "id": "j35",
@@ -351,7 +351,7 @@
    "en": "Al-Bahith Journal",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
-   "n": 1148
+   "n": 1149
   },
   {
    "id": "j406",
@@ -375,7 +375,7 @@
    "en": "Kirkuk University Journal For Agricultural Sciences (KUJAS)",
    "uni": "جامعة كركوك",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/275",
-   "n": 1082
+   "n": 1087
   },
   {
    "id": "j177",
@@ -415,7 +415,7 @@
    "en": "Journal of Engineering and Sustainable Development (JEASD)",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/336",
-   "n": 929
+   "n": 944
   },
   {
    "id": "j136",
@@ -487,7 +487,7 @@
    "en": "Al Mustansiriyah Journal of Pharmaceutical Sciences",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/335",
-   "n": 801
+   "n": 811
   },
   {
    "id": "j215",
@@ -511,7 +511,7 @@
    "en": "Journal of Jurisprudence Faculty",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/445",
-   "n": 780
+   "n": 782
   },
   {
    "id": "j332",
@@ -535,7 +535,7 @@
    "en": "Regional Studies Journal",
    "uni": "جامعة الموصل",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/313",
-   "n": 826
+   "n": 838
   },
   {
    "id": "j168",
@@ -551,7 +551,7 @@
    "en": "University of Anbar Sport and Physical Education Science Journal",
    "uni": "جامعة الانبار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/417",
-   "n": 826
+   "n": 827
   },
   {
    "id": "j210",
@@ -615,7 +615,7 @@
    "en": "Basrah Journal of Surgery",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/174",
-   "n": 751
+   "n": 755
   },
   {
    "id": "j435",
@@ -623,7 +623,7 @@
    "en": "kufa Journal for Nursing sciences",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/435",
-   "n": 733
+   "n": 735
   },
   {
    "id": "j128",
@@ -695,7 +695,7 @@
    "en": "Al-Rafidain Journal of Medical Sciences",
    "uni": "كلية الرافدين الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/351",
-   "n": 657
+   "n": 658
   },
   {
    "id": "j294",
@@ -735,7 +735,7 @@
    "en": "Thi-Qar University Journal for Agricultural Researches",
    "uni": "جامعة ذي قار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/388",
-   "n": 650
+   "n": 658
   },
   {
    "id": "j88",
@@ -799,7 +799,7 @@
    "en": "Kufa Journal For Veterinary Medical Sciences",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/439",
-   "n": 537
+   "n": 547
   },
   {
    "id": "j267",
@@ -807,7 +807,7 @@
    "en": "Karbala International Journal of Modern Science",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/267",
-   "n": 545
+   "n": 549
   },
   {
    "id": "j470",
@@ -839,7 +839,7 @@
    "en": "political issues",
    "uni": "جامعة النهرين",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/122",
-   "n": 533
+   "n": 544
   },
   {
    "id": "j326",
@@ -847,7 +847,7 @@
    "en": "JOURNAL INTELLIGENCE RESEARCHES",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/326",
-   "n": 489
+   "n": 519
   },
   {
    "id": "j123",
@@ -999,7 +999,7 @@
    "en": "Iraqi Journal of Aquaculture",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/166",
-   "n": 386
+   "n": 444
   },
   {
    "id": "j245",
@@ -1223,7 +1223,7 @@
    "en": "Iraqi Journal of Cancer and Medical Genetics",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/322",
-   "n": 266
+   "n": 274
   },
   {
    "id": "j45",
@@ -1287,7 +1287,7 @@
    "en": "Mesopotamian Journal of Marine Science",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/185",
-   "n": 223
+   "n": 233
   },
   {
    "id": "j438",
@@ -1351,7 +1351,7 @@
    "en": "Al- Anbar Medical Journal",
    "uni": "جامعة الانبار",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/482",
-   "n": 243
+   "n": 253
   },
   {
    "id": "j222",
@@ -1399,7 +1399,7 @@
    "en": "Mustansiriyah journal of pure and applied sciences",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/334",
-   "n": 185
+   "n": 196
   },
   {
    "id": "j229",
@@ -1583,7 +1583,7 @@
    "en": "Wasit Journal of Computer and Mathematics Science",
    "uni": "جامعة واسط",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/465",
-   "n": 179
+   "n": 185
   },
   {
    "id": "j171",
@@ -1591,7 +1591,7 @@
    "en": "Journal of Basrah Researches (Sciences)",
    "uni": "جامعة البصرة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/171",
-   "n": 165
+   "n": 188
   },
   {
    "id": "j346",
@@ -1639,7 +1639,7 @@
    "en": "Muthanna Medical Journal",
    "uni": "جامعة المثنى",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/111",
-   "n": 246
+   "n": 247
   },
   {
    "id": "j528",
@@ -1719,7 +1719,7 @@
    "en": "Fnon Al-Rafidayn Journal",
    "uni": "جامعة الموصل",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/317",
-   "n": 150
+   "n": 163
   },
   {
    "id": "j118",
@@ -1991,7 +1991,7 @@
    "en": "Mesopotamian Journal of Computer Science",
    "uni": "جامعة الامام جعفر الصادق",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/565",
-   "n": 93
+   "n": 94
   },
   {
    "id": "j533",
@@ -2135,7 +2135,7 @@
    "en": "Kerbala Journal of Nursing and Health Sciences",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/518",
-   "n": 68
+   "n": 79
   },
   {
    "id": "j562",
@@ -2279,7 +2279,7 @@
    "en": "al-turath Medical Journal",
    "uni": "جامعه التراث",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/573",
-   "n": 44
+   "n": 57
   },
   {
    "id": "j110",
@@ -2303,7 +2303,7 @@
    "en": "Durar journal of Islamic studies",
    "uni": "جامعة ديالى",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/532",
-   "n": 45
+   "n": 51
   },
   {
    "id": "j84",
@@ -2351,7 +2351,7 @@
    "en": "Al-Turath Journal for Biology",
    "uni": "جامعه التراث",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/587",
-   "n": 40
+   "n": 53
   },
   {
    "id": "j374",
@@ -3919,7 +3919,7 @@
    "en": "Humanities Journal of University of Zakho",
    "uni": "جامعة زاخو",
    "site": "https://hjuoz.uoz.edu.krd/index.php/hum",
-   "n": 1039
+   "n": 1048
   },
   {
    "id": "j904",
@@ -4207,7 +4207,7 @@
    "en": "Babylonian Journal of Mechanical Engineering",
    "uni": "جامعة الامام جعفر الصادق",
    "site": "https://map.researchcommons.org/bjme",
-   "n": 51
+   "n": 54
   },
   {
    "id": "j937",
@@ -4231,7 +4231,7 @@
    "en": "Iraqi Geological Journal",
    "uni": "اتحاد الجيولوجيين العراقيين",
    "site": "https://igj-iraq.org/",
-   "n": 1349
+   "n": 1362
   }
  ]
 }
