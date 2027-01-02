@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "journals": [
   {
    "id": "bsj",
@@ -271,7 +271,7 @@
    "en": "Magazine of historical studies and archaeology",
    "uni": "جامعة بغداد",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/44",
-   "n": 1537
+   "n": 1555
   },
   {
    "id": "j35",
@@ -319,7 +319,7 @@
    "en": "journal of Language Studies",
    "uni": "جامعة تكريت",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/398",
-   "n": 1244
+   "n": 1256
   },
   {
    "id": "j461",
@@ -351,7 +351,7 @@
    "en": "Al-Bahith Journal",
    "uni": "جامعة كربلاء",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/261",
-   "n": 1149
+   "n": 1150
   },
   {
    "id": "j406",
@@ -367,7 +367,7 @@
    "en": "Zanco Journal of Pure and Applied Sciences",
    "uni": "جامعة صلاح الدين",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/355",
-   "n": 1158
+   "n": 1174
   },
   {
    "id": "j275",
@@ -591,7 +591,7 @@
    "en": "Wasit Journal Of Sports Sciences",
    "uni": "جامعة واسط",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/467",
-   "n": 768
+   "n": 771
   },
   {
    "id": "j61",
@@ -695,7 +695,7 @@
    "en": "Al-Rafidain Journal of Medical Sciences",
    "uni": "كلية الرافدين الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/351",
-   "n": 658
+   "n": 659
   },
   {
    "id": "j294",
@@ -839,7 +839,7 @@
    "en": "political issues",
    "uni": "جامعة النهرين",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/122",
-   "n": 544
+   "n": 547
   },
   {
    "id": "j326",
@@ -903,7 +903,7 @@
    "en": "Al-Qadisiyah Journal for Engineering Sciences",
    "uni": "جامعة القادسية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/141",
-   "n": 438
+   "n": 453
   },
   {
    "id": "j137",
@@ -1055,7 +1055,7 @@
    "en": "journal port science research",
    "uni": "جامعة اوروك الاهلية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/457",
-   "n": 405
+   "n": 408
   },
   {
    "id": "j427",
@@ -1223,7 +1223,7 @@
    "en": "Iraqi Journal of Cancer and Medical Genetics",
    "uni": "الجامعة المستنصرية",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/322",
-   "n": 274
+   "n": 275
   },
   {
    "id": "j45",
@@ -1295,7 +1295,7 @@
    "en": "Kufa Journal for Agricultural Sciences",
    "uni": "جامعة الكوفة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/438",
-   "n": 221
+   "n": 222
   },
   {
    "id": "j276",
@@ -1455,7 +1455,7 @@
    "en": "Al-Farabi Journal of Engineering Sciences",
    "uni": "كلية الفارابي الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/97",
-   "n": 207
+   "n": 208
   },
   {
    "id": "j325",
@@ -1671,7 +1671,7 @@
    "en": "Research and Islamic Studies Journal",
    "uni": "ديوان الوقف السني",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/369",
-   "n": 201
+   "n": 208
   },
   {
    "id": "j426",
@@ -1967,7 +1967,7 @@
    "en": "Journal of Prospective Researches",
    "uni": "كلية الحدباء الجامعة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/99",
-   "n": 110
+   "n": 112
   },
   {
    "id": "j75",
@@ -2215,7 +2215,7 @@
    "en": "Iraqi Journal of Natural Sciences and Nanotechnology",
    "uni": "العتبة الحسينية المقدسة",
    "site": "https://iasj.mohesr.gov.iq/journals/journal/view/373",
-   "n": 53
+   "n": 56
   },
   {
    "id": "j455",
